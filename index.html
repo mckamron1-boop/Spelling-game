@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expedited IELTS Vocabulary</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --accent: #4f8ef7; --accent2: #6c63ff;
+  --green: #58cc02; --green2: #89e219;
+  --red: #ff4b4b; --gold: #ffc800; --gold2: #ffde59;
+  --orange: #ff9600; --teal: #1cb0f6;
+  --bg: #f7f9fc; --bg2: #ffffff; --bg3: #eef2f8;
+  --card: #ffffff; --border: #e0e8f4;
+  --text: #1c2635; --text2: #6b7a99; --text3: #a0aec0;
+  --shadow: 0 2px 12px rgba(79,142,247,0.10);
+  --shadow2: 0 4px 24px rgba(79,142,247,0.16);
+  --prog-bg: #e0e8f4;
+}
+[data-theme="dark"] {
+  --bg: #111827; --bg2: #1e2a3a; --bg3: #162032;
+  --card: #1e2a3a; --border: #2a3a52;
+  --text: #f0f4ff; --text2: #8899bb; --text3: #4a5a77;
+  --shadow: 0 2px 12px rgba(0,0,0,0.3);
+  --shadow2: 0 4px 24px rgba(0,0,0,0.4);
+  --prog-bg: #2a3a52;
+}
+.logo-img { width: 120px; height: 120px; object-fit: contain; mix-blend-mode: multiply; }
+[data-theme="dark"] .logo-img { mix-blend-mode: normal; filter: drop-shadow(0 0 10px rgba(255,255,255,0.1)); }
+.logo-mini { width: 28px; height: 28px; object-fit: contain; mix-blend-mode: multiply; }
+[data-theme="dark"] .logo-mini { mix-blend-mode: normal; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Nunito', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; transition: background 0.3s, color 0.3s; }
+.screen { display: none; }
+.screen.active { display: block; }
+
+.new-topics-divider { margin: 18px 0 12px; position: relative; }
+.new-topics-divider-line { display: flex; align-items: center; gap: 10px; padding: 0 20px; }
+.new-topics-divider-line::before, .new-topics-divider-line::after { content: ''; flex: 1; height: 2px; background: linear-gradient(90deg, transparent, var(--border)); }
+.new-topics-divider-line::after { background: linear-gradient(90deg, var(--border), transparent); }
+.new-badge { background: linear-gradient(135deg, #6c63ff, #4f8ef7); color: white; border-radius: 50px; padding: 5px 14px; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.8px; text-transform: uppercase; white-space: nowrap; box-shadow: 0 2px 10px rgba(108,99,255,0.35); flex-shrink: 0; }
+.new-topics-date { font-size: 0.65rem; color: var(--text3); font-weight: 700; text-align: center; margin-top: 6px; letter-spacing: 0.5px; }
+
+#home { max-width: 480px; margin: 0 auto; padding-bottom: 90px; }
+.topbar { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px 0; }
+.theme-btn { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--border); background: var(--bg2); font-size: 1.3rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.2s; box-shadow: var(--shadow); }
+.theme-btn:hover { transform: scale(1.1); }
+.hero { padding: 10px 20px 20px; text-align: center; }
+.hero-logo { width: 120px; height: 120px; object-fit: contain; margin: 0 auto 10px; filter: drop-shadow(0 4px 14px rgba(79,142,247,0.22)); }
+.hero-title { font-size: 1.85rem; font-weight: 900; color: var(--text); line-height: 1.1; margin-bottom: 2px; }
+.hero-title span { color: var(--accent); }
+.hero-sub { font-size: 0.85rem; color: var(--text2); font-weight: 700; margin-bottom: 4px; display: block; opacity: 0.7; }
+.powered { font-size: 0.72rem; color: var(--text3); letter-spacing: 0.5px; opacity: 0.8; }
+
+.stats-row { display: flex; gap: 10px; margin: 0 20px 22px; }
+.stat-box { flex: 1; background: var(--bg2); border: 2px solid var(--border); border-radius: 16px; padding: 14px 8px; text-align: center; box-shadow: var(--shadow); }
+.stat-num { font-size: 1.4rem; font-weight: 900; color: var(--accent); display: block; line-height: 1; }
+.stat-lbl { font-size: 0.68rem; color: var(--text2); font-weight: 600; margin-top: 3px; display: block; }
+
+.sec-head { display: flex; align-items: center; justify-content: space-between; padding: 0 20px; margin-bottom: 11px; }
+.sec-title { font-size: 1rem; font-weight: 800; color: var(--text); }
+
+.modes-wrap { display: flex; gap: 12px; padding: 0 20px; margin-bottom: 24px; }
+.mode-card { flex: 1; border-radius: 20px; padding: 20px 14px; text-align: center; cursor: pointer; transition: all 0.2s; border: 3px solid transparent; position: relative; overflow: hidden; }
+.mode-card:hover { transform: translateY(-3px); }
+.mode-card:active { transform: scale(0.96); }
+.mode-card.flash { background: linear-gradient(145deg,#e8f0ff,#d4e4ff); border-color: #c0d5ff; }
+[data-theme="dark"] .mode-card.flash { background: linear-gradient(145deg,#1a2a4a,#1e3460); border-color: #2a4a80; }
+.mode-card.test-mode { background: linear-gradient(145deg,#e8fbe8,#d0f5d0); border-color: #b8edb8; }
+[data-theme="dark"] .mode-card.test-mode { background: linear-gradient(145deg,#0f2a1a,#122a18); border-color: #1a4a28; }
+.mode-card.active-mode.flash { border-color: var(--accent); box-shadow: 0 6px 20px rgba(79,142,247,0.25); }
+.mode-card.active-mode.test-mode { border-color: var(--green); box-shadow: 0 6px 20px rgba(88,204,2,0.25); }
+.mode-icon { font-size: 2rem; margin-bottom: 8px; display: block; }
+.mode-name { font-size: 0.95rem; font-weight: 800; color: var(--text); margin-bottom: 4px; }
+.mode-desc { font-size: 0.7rem; color: var(--text2); line-height: 1.4; font-weight: 600; }
+
+.topics-wrap { padding: 0 20px; }
+.all-card { background: linear-gradient(135deg,var(--accent),var(--accent2)); border-radius: 18px; padding: 18px 20px; display: flex; align-items: center; gap: 14px; cursor: pointer; margin-bottom: 10px; box-shadow: 0 6px 20px rgba(79,142,247,0.3); transition: all 0.2s; }
+.all-card:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(79,142,247,0.4); }
+.all-card:active { transform: scale(0.98); }
+.all-card-icon { font-size: 2rem; }
+.all-card-info { flex: 1; }
+.all-card-name { font-size: 1rem; font-weight: 800; color: #fff; }
+.all-card-sub { font-size: 0.73rem; color: rgba(255,255,255,0.8); margin-top: 2px; font-weight: 600; }
+.all-card-arrow { color: rgba(255,255,255,0.9); font-size: 1.2rem; font-weight: 800; }
+
+.topic-item { background: var(--bg2); border: 2px solid var(--border); border-radius: 16px; padding: 13px 16px; display: flex; align-items: center; gap: 12px; cursor: pointer; margin-bottom: 8px; transition: all 0.2s; box-shadow: var(--shadow); }
+.topic-item:hover { border-color: var(--accent); transform: translateY(-1px); box-shadow: var(--shadow2); }
+.topic-item:active { transform: scale(0.98); }
+.topic-item.new-topic-item { border-color: rgba(108,99,255,0.25); background: linear-gradient(135deg, var(--bg2), rgba(108,99,255,0.03)); }
+.topic-item.new-topic-item:hover { border-color: var(--accent2); box-shadow: 0 4px 16px rgba(108,99,255,0.15); }
+.t-emoji { font-size: 1.3rem; flex-shrink: 0; }
+.t-info { flex: 1; min-width: 0; }
+.t-name { font-size: 0.88rem; font-weight: 700; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.t-count { font-size: 0.68rem; color: var(--text2); font-weight: 600; margin-top: 2px; }
+.t-progress { text-align: right; flex-shrink: 0; }
+.t-pct { font-size: 0.72rem; font-weight: 800; color: var(--accent); }
+.mini-bar { width: 48px; height: 5px; background: var(--prog-bg); border-radius: 3px; overflow: hidden; margin-top: 3px; }
+.mini-fill { height: 100%; background: linear-gradient(90deg,var(--teal),var(--green)); border-radius: 3px; transition: width 0.5s; }
+
+.bottom-bar { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 480px; padding: 12px 20px 20px; background: var(--bg); border-top: 2px solid var(--border); z-index: 50; }
+.start-btn { width: 100%; padding: 17px; background: var(--accent); color: white; font-family: 'Nunito',sans-serif; font-size: 1rem; font-weight: 800; border: none; border-radius: 16px; cursor: pointer; transition: all 0.2s; box-shadow: 0 4px 16px rgba(79,142,247,0.4); }
+.start-btn:hover { transform: translateY(-2px); }
+.start-btn:active { transform: scale(0.97); }
+
+/* OVERLAY */
+.overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5); backdrop-filter: blur(4px); z-index: 100; align-items: flex-end; justify-content: center; }
+.overlay.open { display: flex; }
+.overlay-sheet { background: var(--bg2); border-radius: 24px 24px 0 0; padding: 20px 20px 40px; width: 100%; max-width: 480px; max-height: 82vh; overflow-y: auto; animation: sheetUp 0.28s ease; }
+@keyframes sheetUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
+.sheet-handle { width: 40px; height: 4px; background: var(--border); border-radius: 2px; margin: 0 auto 18px; }
+.sheet-title { font-size: 1.1rem; font-weight: 800; color: var(--text); margin-bottom: 4px; }
+.sheet-sub { font-size: 0.78rem; color: var(--text2); font-weight: 600; margin-bottom: 16px; }
+.sheet-section { margin-bottom: 18px; }
+.sheet-sec-label { font-size: 0.68rem; font-weight: 800; color: var(--text2); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 10px; }
+.dir-btns { display: flex; gap: 8px; }
+.dir-btn { flex: 1; background: var(--bg3); border: 2px solid var(--border); border-radius: 14px; padding: 13px 10px; text-align: center; cursor: pointer; transition: all 0.2s; font-family: 'Nunito',sans-serif; }
+.dir-btn .db-flag { font-size: 1.3rem; }
+.dir-btn .db-text { font-size: 0.72rem; color: var(--text2); font-weight: 700; margin-top: 4px; }
+.dir-btn.sel { border-color: var(--accent); background: rgba(79,142,247,0.1); }
+.dir-btn.sel .db-text { color: var(--accent); }
+.chips { display: flex; flex-wrap: wrap; gap: 7px; max-height: 200px; overflow-y: auto; }
+.chip { background: var(--bg3); border: 2px solid var(--border); border-radius: 50px; padding: 6px 13px; font-size: 0.75rem; font-weight: 700; color: var(--text2); cursor: pointer; transition: all 0.18s; font-family: 'Nunito',sans-serif; }
+.chip.sel { border-color: var(--accent); color: var(--accent); background: rgba(79,142,247,0.1); }
+.sheet-go-btn { width: 100%; padding: 17px; background: var(--green); color: white; font-family: 'Nunito',sans-serif; font-size: 1rem; font-weight: 800; border: none; border-radius: 16px; cursor: pointer; margin-top: 18px; box-shadow: 0 4px 16px rgba(88,204,2,0.35); transition: all 0.2s; }
+.sheet-go-btn:hover { transform: translateY(-2px); }
+.sheet-go-btn:active { transform: scale(0.97); }
+
+/* GAME SHARED */
+.game-wrap { max-width: 480px; margin: 0 auto; min-height: 100vh; display: flex; flex-direction: column; }
+.g-header { display: flex; align-items: center; gap: 12px; padding: 18px 20px 0; }
+.g-back { width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--border); background: var(--bg2); display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 1rem; color: var(--text2); transition: all 0.2s; flex-shrink: 0; font-weight: 800; }
+.g-back:hover { border-color: var(--red); color: var(--red); }
+.g-prog-wrap { flex: 1; }
+.g-prog-bar { height: 10px; background: var(--prog-bg); border-radius: 6px; overflow: hidden; }
+.g-prog-fill { height: 100%; background: linear-gradient(90deg,var(--teal),var(--green)); border-radius: 6px; transition: width 0.4s ease; }
+.g-counter { font-size: 0.82rem; font-weight: 800; color: var(--text2); white-space: nowrap; }
+.hearts { display: flex; gap: 3px; }
+.heart { font-size: 1.1rem; transition: all 0.4s; }
+.heart.lost { filter: grayscale(1); opacity: 0.25; transform: scale(0.8); }
+.heart.losing { animation: heartLose 0.4s ease forwards; }
+@keyframes heartLose { 0%{transform:scale(1)} 30%{transform:scale(1.4) rotate(-20deg)} 100%{transform:scale(0.8);filter:grayscale(1);opacity:0.25} }
+.hearts.danger .heart:not(.lost) { animation: heartPulse 0.8s infinite; }
+@keyframes heartPulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.25)} }
+
+/* FLASHCARD */
+#flashcard { min-height: 100vh; }
+.fc-body { flex: 1; display: flex; flex-direction: column; align-items: center; padding: 20px 20px 12px; }
+.fc-label { font-size: 0.72rem; font-weight: 800; color: var(--text3); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 6px; text-align: center; }
+.fc-topic { font-size: 0.72rem; font-weight: 700; color: var(--text3); margin-bottom: 18px; text-align: center; }
+.fc-round-info { display: flex; flex-direction: column; align-items: center; margin-bottom: 6px; }
+.fc-round-lbl { font-size: 0.72rem; font-weight: 800; color: var(--accent); text-transform: uppercase; letter-spacing: 1px; }
+.fc-queue-info { font-size: 0.65rem; color: var(--text3); font-weight: 600; margin-top: 2px; }
+.fc-card-area { width: 100%; perspective: 1000px; margin-bottom: 18px; }
+.flip-card { width: 100%; height: 240px; position: relative; transform-style: preserve-3d; transition: transform 0.5s cubic-bezier(0.4,0,0.2,1); cursor: pointer; }
+.flip-card.flipped { transform: rotateY(180deg); }
+.flip-card.no-anim { transition: none !important; }
+.card-face { position: absolute; inset: 0; border-radius: 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 28px; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.cf-front { background: var(--bg2); border: 3px solid var(--border); box-shadow: 0 8px 32px rgba(79,142,247,0.12); }
+[data-theme="dark"] .cf-front { box-shadow: 0 8px 32px rgba(0,0,0,0.3); }
+.cf-back { background: var(--bg2); border: 3px solid rgba(28,176,246,0.3); box-shadow: 0 8px 32px rgba(28,176,246,0.15); transform: rotateY(180deg); }
+.cf-badge { font-size: 0.7rem; font-weight: 800; color: var(--text3); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 12px; }
+.cf-back .cf-badge { color: var(--accent); }
+.cf-word { font-size: 1.8rem; font-weight: 900; color: var(--text); text-align: center; line-height: 1.2; }
+.cf-back .cf-word { color: var(--text); font-size: 1.5rem; }
+.cf-hint { font-size: 0.72rem; color: var(--text3); margin-top: 16px; font-weight: 600; }
+.sound-anim { display: flex; gap: 3px; align-items: center; margin-top: 10px; height: 18px; }
+.sa-bar { width: 3px; border-radius: 2px; background: var(--teal); opacity: 0.5; }
+.fc-tap-hint { font-size: 0.75rem; color: var(--text3); font-weight: 600; text-align: center; margin-bottom: 12px; }
+.fc-btns { display: flex; gap: 12px; width: 100%; }
+.fc-btn { flex: 1; padding: 16px; border: none; border-radius: 16px; font-family: 'Nunito',sans-serif; font-size: 0.95rem; font-weight: 800; cursor: pointer; transition: all 0.2s; }
+.btn-no { background: rgba(255,75,75,0.1); color: var(--red); border: 2px solid rgba(255,75,75,0.3); }
+.btn-yes { background: rgba(88,204,2,0.1); color: var(--green); border: 2px solid rgba(88,204,2,0.3); }
+.btn-no:hover { background: rgba(255,75,75,0.2); }
+.btn-yes:hover { background: rgba(88,204,2,0.2); }
+.fc-sound-btn { margin-top: 10px; background: none; border: 2px solid var(--border); border-radius: 50px; padding: 8px 18px; font-size: 0.85rem; cursor: pointer; color: var(--text2); font-family: 'Nunito',sans-serif; transition: all 0.2s; }
+.fc-sound-btn:hover { border-color: var(--teal); color: var(--teal); }
+
+/* WORD TYPE BADGE */
+.word-type-badge { display: inline-block; background: rgba(79,142,247,0.12); color: var(--accent); border-radius: 50px; padding: 3px 10px; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; margin-top: 8px; }
+.cf-back .word-type-badge { background: rgba(28,176,246,0.2); color: #7dd3fc; }
+
+/* DUO TEST */
+#duotest { min-height: 100vh; }
+.duo-body { flex: 1; padding: 20px; }
+.duo-score-row { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+.streak-badge { background: linear-gradient(135deg,#ff9600,#ffc800); color: #fff; border-radius: 50px; padding: 5px 12px; font-size: 0.75rem; font-weight: 800; }
+.duo-xp { font-size: 0.82rem; font-weight: 800; color: var(--gold); }
+.duo-progress-txt { font-size: 0.78rem; color: var(--text3); font-weight: 700; margin-left: auto; }
+.duo-type-label { font-size: 0.72rem; font-weight: 800; color: var(--text3); letter-spacing: 1.2px; text-transform: uppercase; margin-bottom: 8px; }
+.duo-question { font-size: 1.25rem; font-weight: 900; color: var(--text); margin-bottom: 22px; line-height: 1.3; }
+.duo-opts { display: flex; flex-direction: column; gap: 10px; }
+.duo-opt { background: var(--bg2); border: 3px solid var(--border); border-radius: 16px; padding: 16px 18px; font-size: 0.95rem; font-weight: 700; color: var(--text); cursor: pointer; transition: all 0.18s; text-align: left; font-family: 'Nunito',sans-serif; }
+.duo-opt:hover:not(:disabled) { border-color: var(--accent); transform: translateX(4px); }
+.duo-opt.selected { border-color: var(--accent); background: rgba(79,142,247,0.1); color: var(--accent); }
+.duo-opt.correct { border-color: var(--green); background: rgba(88,204,2,0.1); color: var(--green); }
+.duo-opt.wrong { border-color: var(--red); background: rgba(255,75,75,0.08); color: var(--red); }
+.duo-opt:disabled { cursor: default; }
+.match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.match-item { background: var(--bg2); border: 3px solid var(--border); border-radius: 14px; padding: 13px 12px; font-size: 0.85rem; font-weight: 700; text-align: center; cursor: pointer; transition: all 0.18s; color: var(--text); font-family: 'Nunito',sans-serif; }
+.match-item:hover:not(:disabled) { border-color: var(--accent); }
+.match-item.sel { border-color: var(--accent2); background: rgba(108,99,255,0.1); color: var(--accent2); }
+.match-item.matched { border-color: var(--green); background: rgba(88,204,2,0.1); color: var(--green); opacity: 0.6; cursor: default; }
+.match-item.wrong-shake { animation: shake 0.4s ease; border-color: var(--red); background: rgba(255,75,75,0.08); }
+@keyframes shake { 0%,100%{transform:translateX(0)} 20%{transform:translateX(-6px)} 40%{transform:translateX(6px)} 60%{transform:translateX(-4px)} 80%{transform:translateX(4px)} }
+.feedback-bar { border-radius: 16px; padding: 14px 18px; display: none; margin-top: 16px; align-items: center; gap: 12px; }
+.feedback-bar.show { display: flex; }
+.feedback-bar.ok { background: rgba(88,204,2,0.1); border: 2px solid rgba(88,204,2,0.3); }
+.feedback-bar.bad { background: rgba(255,75,75,0.08); border: 2px solid rgba(255,75,75,0.2); }
+.fb-icon { font-size: 1.6rem; }
+.fb-title { font-size: 0.9rem; font-weight: 800; }
+.feedback-bar.ok .fb-title { color: var(--green); }
+.feedback-bar.bad .fb-title { color: var(--red); }
+.fb-answer { font-size: 0.78rem; color: var(--text2); font-weight: 600; margin-top: 2px; }
+.duo-bottom { padding: 16px 20px 32px; }
+.check-btn, .cont-btn { width: 100%; padding: 17px; border: none; border-radius: 16px; font-family: 'Nunito',sans-serif; font-size: 1rem; font-weight: 800; cursor: pointer; transition: all 0.2s; display: none; }
+.check-btn { background: var(--accent); color: white; box-shadow: 0 4px 16px rgba(79,142,247,0.4); display: block; }
+.check-btn:disabled { opacity: 0.4; cursor: default; box-shadow: none; }
+.cont-btn { background: var(--green); color: white; box-shadow: 0 4px 16px rgba(88,204,2,0.35); }
+.check-btn:not(:disabled):hover, .cont-btn:hover { transform: translateY(-2px); }
+
+/* RESULTS */
+.results-wrap { max-width: 480px; margin: 0 auto; padding: 40px 20px; text-align: center; }
+.res-mascot { font-size: 5rem; margin-bottom: 12px; display: block; }
+.res-title { font-size: 1.8rem; font-weight: 900; color: var(--text); margin-bottom: 6px; }
+.res-sub { font-size: 0.9rem; color: var(--text2); font-weight: 600; margin-bottom: 28px; }
+.res-stats { display: flex; gap: 12px; margin-bottom: 28px; }
+.res-stat-box { flex: 1; background: var(--bg2); border: 2px solid var(--border); border-radius: 18px; padding: 18px 10px; }
+.rs-num { font-size: 1.8rem; font-weight: 900; display: block; }
+.rs-lbl { font-size: 0.7rem; color: var(--text2); font-weight: 700; margin-top: 3px; display: block; }
+.res-actions { display: flex; flex-direction: column; gap: 10px; }
+.ra-btn { padding: 16px; border: none; border-radius: 16px; font-family: 'Nunito',sans-serif; font-size: 0.95rem; font-weight: 800; cursor: pointer; transition: all 0.2s; }
+.ra-btn.primary { background: var(--accent); color: white; box-shadow: 0 4px 16px rgba(79,142,247,0.4); }
+.ra-btn.secondary { background: var(--bg2); color: var(--text2); border: 2px solid var(--border); }
+.ra-btn.go-gold { background: linear-gradient(135deg,#ffc800,#ff9600); color: white; }
+.ra-btn.go-teal { background: var(--teal); color: white; }
+.ra-btn.go-sec { background: var(--bg2); color: var(--text2); border: 2px solid var(--border); }
+.ra-btn:hover { transform: translateY(-2px); }
+
+/* LOADING */
+#loading-overlay { position: fixed; inset: 0; background: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 999; gap: 16px; }
+.loading-spinner { width: 48px; height: 48px; border: 4px solid var(--border); border-top-color: var(--accent); border-radius: 50%; animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.loading-text { font-size: 0.85rem; color: var(--text2); font-weight: 700; }
+
+/* LANG OVERLAY */
+#langSelectOverlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); backdrop-filter: blur(6px); z-index: 200; align-items: center; justify-content: center; }
+#langSelectOverlay.show { display: flex; }
+.lang-box { background: var(--bg2); border: 2px solid var(--border); border-radius: 28px; padding: 32px 28px; width: 340px; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,0.3); animation: popIn 0.3s cubic-bezier(0.34,1.56,0.64,1); }
+@keyframes popIn { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.lang-logo { font-size: 3rem; display: block; margin-bottom: 12px; }
+.lang-title { font-size: 1.3rem; font-weight: 900; color: var(--text); margin-bottom: 6px; }
+.lang-sub { font-size: 0.82rem; color: var(--text2); font-weight: 600; margin-bottom: 22px; }
+.lang-btns { display: flex; flex-direction: column; gap: 10px; }
+.lang-btn { display: flex; align-items: center; gap: 14px; padding: 16px 20px; border: 3px solid var(--border); border-radius: 18px; background: var(--bg3); cursor: pointer; transition: all 0.2s; font-family: 'Nunito',sans-serif; }
+.lang-btn:hover { transform: translateY(-2px); border-color: var(--accent); }
+.lang-btn-flag { font-size: 2rem; }
+.lang-btn-name { font-size: 1rem; font-weight: 800; color: var(--text); }
+.lang-btn-sub { font-size: 0.72rem; color: var(--text2); font-weight: 600; margin-top: 2px; }
+.lang-btn-info { text-align: left; }
+.ru-btn:hover { border-color: #4f8ef7; }
+.uz-btn:hover { border-color: #58cc02; }
+
+/* GAME OVER */
+#gameOverScreen { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.7); backdrop-filter: blur(6px); z-index: 150; align-items: center; justify-content: center; }
+#gameOverScreen.show { display: flex; }
+.go-box { background: var(--bg2); border: 2px solid var(--border); border-radius: 28px; padding: 32px 28px; width: 340px; text-align: center; }
+.go-mascot { font-size: 3.5rem; margin-bottom: 12px; display: block; animation: bounce 0.5s ease; }
+@keyframes bounce { 0%,100%{transform:scale(1)} 50%{transform:scale(1.2)} }
+.go-title { font-size: 1.5rem; font-weight: 900; color: var(--text); margin-bottom: 6px; }
+.go-sub { font-size: 0.85rem; color: var(--text2); font-weight: 600; margin-bottom: 20px; }
+.go-score { display: flex; gap: 10px; margin-bottom: 20px; }
+.go-stat { flex: 1; background: var(--bg3); border-radius: 14px; padding: 12px 8px; }
+.go-num { font-size: 1.4rem; font-weight: 900; display: block; }
+.go-lbl { font-size: 0.65rem; color: var(--text2); font-weight: 700; }
+.go-btns { display: flex; flex-direction: column; gap: 8px; }
+.go-btn { padding: 14px; border: none; border-radius: 14px; font-family: 'Nunito',sans-serif; font-size: 0.9rem; font-weight: 800; cursor: pointer; transition: all 0.2s; }
+.go-btn.retry { background: var(--accent); color: white; }
+.go-btn.home { background: var(--bg3); color: var(--text2); border: 2px solid var(--border); }
+.go-btn:hover { transform: translateY(-2px); }
+
+/* COIN */
+.coin-display { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; font-weight: 800; color: var(--gold); }
+</style>
+</head>
+<body>
+
+<!-- LOADING -->
+<div id="loading-overlay">
+  <div class="loading-spinner"></div>
+  <div class="loading-text">Loading vocabulary...</div>
+</div>
+
+<!-- HOME -->
+<div id="home" class="screen active">
+  <div class="topbar">
+    <div style="display:flex;align-items:center;gap:8px">
+      <div style="font-size:0.75rem;font-weight:700;color:var(--text3);opacity:0.8">Genius English Courses</div>
+    </div>
+    <div style="display:flex;gap:8px;align-items:center">
+      <div class="coin-display">🪙 <span id="coinDisplay">0</span></div>
+      <button class="theme-btn" id="themeBtn" onclick="toggleTheme()">🌙</button>
+      <button class="theme-btn" id="langSwitchBtn" onclick="switchLang()" style="font-size:1rem">🇷🇺</button>
+    </div>
+  </div>
+  <div class="hero">
+    <div class="hero-logo"><img src="logo.png" class="logo-img"></div>
+    <div class="hero-title">Words from<br><span>Reading Passages</span></div>
+    <div class="hero-sub" id="heroSubline">800+ words · progress saved</div>
+    <div class="powered">Powered by Runtime Forge</div>
+  </div>
+  <div class="stats-row">
+    <div class="stat-box"><span class="stat-num" id="statTotal">0</span><span class="stat-lbl">Total Words</span></div>
+    <div class="stat-box"><span class="stat-num" id="statLearned" style="color:var(--teal)">0</span><span class="stat-lbl">Learning</span></div>
+    <div class="stat-box"><span class="stat-num" id="statMastered" style="color:var(--green)">0</span><span class="stat-lbl">Mastered ✓</span></div>
+  </div>
+  <div class="sec-head"><div class="sec-title">Study Mode</div></div>
+  <div class="modes-wrap">
+    <div class="mode-card flash active-mode" data-mode="flashcard" onclick="selectMode(this)">
+      <span class="mode-icon">🃏</span>
+      <div class="mode-name">Flashcards</div>
+      <div class="mode-desc">Learn new words, flip to reveal</div>
+    </div>
+    <div class="mode-card test-mode" data-mode="duotest" onclick="selectMode(this)">
+      <span class="mode-icon">🎯</span>
+      <div class="mode-name">Test</div>
+      <div class="mode-desc">Test your knowledge — multiple choice & matching</div>
+    </div>
+  </div>
+  <div class="sec-head"><div class="sec-title">Choose Topic</div></div>
+  <div class="topics-wrap">
+    <div class="all-card" onclick="openOverlay('all')">
+      <div class="all-card-icon">📚</div>
+      <div class="all-card-info">
+        <div class="all-card-name">All Topics</div>
+        <div class="all-card-sub">Shuffle all words</div>
+      </div>
+      <div class="all-card-arrow">→</div>
+    </div>
+    <div id="topicsList"></div>
+  </div>
+  <div class="bottom-bar">
+    <button class="start-btn" onclick="openOverlay('last')">🚀 Start Studying</button>
+  </div>
+</div>
+
+<!-- GAME OVER SCREEN -->
+<div id="gameOverScreen">
+  <div class="go-box">
+    <span class="go-mascot">💔</span>
+    <div class="go-title">Game Over!</div>
+    <div class="go-sub" id="goSub">You ran out of lives</div>
+    <div class="go-score">
+      <div class="go-stat"><span class="go-num" id="goCorrect" style="color:var(--green)">0</span><span class="go-lbl">Correct</span></div>
+      <div class="go-stat"><span class="go-num" id="goWrong" style="color:var(--red)">0</span><span class="go-lbl">Wrong</span></div>
+      <div class="go-stat"><span class="go-num" id="goXP" style="color:var(--gold)">0</span><span class="go-lbl">XP</span></div>
+    </div>
+    <div class="go-btns">
+      <button class="go-btn retry" onclick="retryAfterGameOver()">🔄 Try Again</button>
+      <button class="go-btn home" onclick="goHome()">🏠 Home</button>
+    </div>
+  </div>
+</div>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay" onclick="overlayBgClick(event)">
+  <div class="overlay-sheet">
+    <div class="sheet-handle"></div>
+    <div class="sheet-title" id="sheetTitle">Settings</div>
+    <div class="sheet-sub" id="sheetSub">Choose options</div>
+    <div class="sheet-section">
+      <div class="sheet-sec-label">Direction</div>
+      <div class="dir-btns">
+        <div class="dir-btn sel" data-d="en-ru" onclick="pickDir(this)"><div class="db-flag">🇬🇧→🌐</div><div class="db-text">Eng → Trans</div></div>
+        <div class="dir-btn" data-d="ru-en" onclick="pickDir(this)"><div class="db-flag">🌐→🇬🇧</div><div class="db-text">Trans → Eng</div></div>
+      </div>
+    </div>
+    <div class="sheet-section">
+      <div class="sheet-sec-label">Topics <span style="color:var(--accent);font-size:0.66rem" id="chipCount"></span></div>
+      <div class="chips" id="chipsList"></div>
+    </div>
+    <button class="sheet-go-btn" onclick="startSession()">🚀 Start!</button>
+  </div>
+</div>
+
+<!-- FLASHCARD -->
+<div id="flashcard" class="screen">
+  <div class="game-wrap">
+    <div class="g-header">
+      <div class="g-back" onclick="goHome()">✕</div>
+      <div class="g-prog-wrap"><div class="g-prog-bar"><div class="g-prog-fill" id="fcProg" style="width:0%"></div></div></div>
+      <div class="g-counter" id="fcCounter">0/0</div>
+    </div>
+    <div class="fc-body">
+      <div class="fc-round-info">
+        <div class="fc-round-lbl" id="fcRoundLbl">Round 1</div>
+        <div class="fc-queue-info" id="fcQueueInfo"></div>
+      </div>
+      <div class="fc-label" id="fcLabel">What does this word mean?</div>
+      <div class="fc-topic" id="fcTopic"></div>
+      <div class="fc-card-area">
+        <div class="flip-card" id="flipCard" onclick="flipCard()">
+          <div class="card-face cf-front">
+            <div class="cf-badge" id="cfFrontBadge">🇬🇧 English</div>
+            <div class="cf-word" id="fcWord">—</div>
+            <div class="sound-anim" id="fcFrontSA"></div>
+            <div class="cf-hint">👆 tap to flip</div>
+          </div>
+          <div class="card-face cf-back">
+            <div class="cf-badge" id="cfBackBadge">🌐 Translation</div>
+            <div class="cf-word" id="fcTranslation">—</div>
+            <div id="fcWordTypeBadge"></div>
+            <div class="sound-anim" id="fcBackSA"></div>
+          </div>
+        </div>
+      </div>
+      <div class="fc-tap-hint" id="fcTapHint">Flip the card to see the translation</div>
+      <div class="fc-btns" id="fcBtns">
+        <button class="fc-btn btn-no" onclick="rateCard(false)">✕ Don't know</button>
+        <button class="fc-btn btn-yes" onclick="rateCard(true)">✓ I know!</button>
+      </div>
+      <button class="fc-sound-btn" onclick="replayFC()">🔊</button>
+    </div>
+  </div>
+</div>
+
+<!-- DUO TEST -->
+<div id="duotest" class="screen">
+  <div class="game-wrap">
+    <div class="g-header">
+      <div class="g-back" onclick="goHome()">✕</div>
+      <div class="g-prog-wrap"><div class="g-prog-bar"><div class="g-prog-fill" id="dtProg" style="width:0%"></div></div></div>
+      <div class="hearts" id="dtHearts">
+        <span class="heart">❤️</span><span class="heart">❤️</span><span class="heart">❤️</span>
+      </div>
+    </div>
+    <div class="duo-body">
+      <div class="duo-score-row">
+        <div class="streak-badge" id="streakBadge" style="display:none">🔥 <span id="streakNum">0</span> in a row</div>
+        <div class="duo-xp" id="duoXP">⭐ 0 XP</div>
+        <div class="duo-progress-txt" id="duoProgTxt">0 / 0</div>
+      </div>
+      <div class="duo-type-label" id="dtTypeLabel">Translation</div>
+      <div class="duo-question" id="dtQuestion">What does this word mean?</div>
+      <div id="dtContent"></div>
+      <div class="feedback-bar" id="dtFeedback">
+        <div class="fb-icon" id="fbIcon"></div>
+        <div class="fb-text"><div class="fb-title" id="fbTitle"></div><div class="fb-answer" id="fbAnswer"></div></div>
+      </div>
+    </div>
+    <div class="duo-bottom">
+      <div class="check-btn" id="dtCheckBtn" onclick="checkAnswer()">CHECK</div>
+      <div class="cont-btn" id="dtContBtn" onclick="nextDuo()">CONTINUE</div>
+    </div>
+  </div>
+</div>
+
+<!-- RESULTS -->
+<div id="results" class="screen">
+  <div class="results-wrap">
+    <div class="res-mascot" id="resMascot">🎉</div>
+    <div class="res-title" id="resTitle">Great!</div>
+    <div class="res-sub" id="resSub">Session Complete</div>
+    <div class="res-stats">
+      <div class="res-stat-box"><span class="rs-num" id="resCorrect" style="color:var(--green)">0</span><span class="rs-lbl">Correct</span></div>
+      <div class="res-stat-box"><span class="rs-num" id="resWrong" style="color:var(--red)">0</span><span class="rs-lbl">Wrong</span></div>
+      <div class="res-stat-box"><span class="rs-num" id="resCoins" style="color:var(--gold)">+0</span><span class="rs-lbl">🪙 Coins</span></div>
+    </div>
+    <div class="res-actions" id="resActionsWin">
+      <button class="ra-btn primary" id="resRepeatBtn" onclick="repeatMistakes()">🔄 Review Mistakes</button>
+      <button class="ra-btn secondary" onclick="goHome()">🏠 Home</button>
+    </div>
+    <div class="res-actions" id="resActionsGameOver" style="display:none">
+      <div style="background:rgba(255,200,0,0.08);border:2px solid rgba(255,200,0,0.25);border-radius:16px;padding:12px 16px;text-align:center;margin-bottom:4px">
+        <div style="font-size:0.82rem;font-weight:700;color:var(--text2)">You have <span id="goCoinsDisplay" style="color:var(--gold);font-weight:900">0</span> 🪙 coins</div>
+      </div>
+      <button class="ra-btn go-gold" id="buyLifeBtn" onclick="buyLifeAndContinue()">🪙 Buy Life — 100 coins</button>
+      <button class="ra-btn go-teal" id="resRepeatBtn2" onclick="repeatMistakes()">🔄 Review Mistakes</button>
+      <button class="ra-btn go-sec" onclick="restartTest()">🔁 Restart</button>
+      <button class="ra-btn go-sec" onclick="goHome()">🏠 Home</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ── LANGUAGE SYSTEM ──
+let appLang = localStorage.getItem('wfrp_beg_lang') || null;
+function getW(w) { return appLang === 'uz' ? (w.uz || w.ru) : w.ru; }
+function chooseLang(lang) {
+  appLang = lang;
+  localStorage.setItem('wfrp_beg_lang', lang);
+  document.getElementById('langSelectOverlay').classList.remove('show');
+  applyLangUI();
+}
+function switchLang() { playSound('tap'); document.getElementById('langSelectOverlay').classList.add('show'); }
+function applyLangUI() {
+  const isUz = appLang === 'uz';
+  const lsb = document.getElementById('langSwitchBtn');
+  if(lsb) lsb.textContent = isUz ? '🇺🇿' : '🇷🇺';
+  
+  const backBadge = document.getElementById('cfBackBadge');
+  if(backBadge) backBadge.textContent = isUz ? '🌐 Tarjima' : '🌐 Перевод';
+
+  document.querySelectorAll('.dir-btn').forEach(btn => {
+    const d = btn.dataset.d;
+    if(d === 'en-ru') { btn.querySelector('.db-flag').textContent = isUz ? '🇬🇧→🇺🇿' : '🇬🇧→🇷🇺'; btn.querySelector('.db-text').textContent = isUz ? 'Eng → Uzb' : 'Eng → Rus'; }
+    else if(d === 'ru-en') { btn.querySelector('.db-flag').textContent = isUz ? '🇺🇿→🇬🇧' : '🇷🇺→🇬🇧'; btn.querySelector('.db-text').textContent = isUz ? 'Uzb → Eng' : 'Rus → Eng'; }
+  });
+  renderTopics(); updHomeStats();
+}
+function checkLangOnStartup() {
+  const storedLang = localStorage.getItem('wfrp_beg_lang');
+  if(!storedLang) {
+    document.getElementById('langSelectOverlay').classList.add('show');
+  } else {
+    appLang = storedLang;
+    applyLangUI();
+  }
+}
+
+// ── SOUNDS ──
+const AudioCtx = window.AudioContext || window.webkitAudioContext;
+let actx = null;
+function getACtx() { if(!actx) actx = new AudioCtx(); return actx; }
+function playSound(type) {
+  try {
+    const ctx = getACtx(); const osc = ctx.createOscillator(); const gain = ctx.createGain();
+    osc.connect(gain); gain.connect(ctx.destination);
+    if(type==='tap'){osc.frequency.value=660;osc.type='sine';gain.gain.setValueAtTime(0.18,ctx.currentTime);gain.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+0.08);osc.start(ctx.currentTime);osc.stop(ctx.currentTime+0.08);}
+    else if(type==='correct'){osc.frequency.setValueAtTime(523,ctx.currentTime);osc.frequency.setValueAtTime(659,ctx.currentTime+0.1);osc.frequency.setValueAtTime(784,ctx.currentTime+0.2);osc.type='sine';gain.gain.setValueAtTime(0.22,ctx.currentTime);gain.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+0.4);osc.start(ctx.currentTime);osc.stop(ctx.currentTime+0.4);}
+    else if(type==='wrong'){osc.frequency.setValueAtTime(330,ctx.currentTime);osc.frequency.setValueAtTime(220,ctx.currentTime+0.12);osc.type='sawtooth';gain.gain.setValueAtTime(0.18,ctx.currentTime);gain.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+0.3);osc.start(ctx.currentTime);osc.stop(ctx.currentTime+0.3);}
+    else if(type==='flip'){osc.frequency.setValueAtTime(880,ctx.currentTime);osc.frequency.exponentialRampToValueAtTime(440,ctx.currentTime+0.15);osc.type='sine';gain.gain.setValueAtTime(0.1,ctx.currentTime);gain.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+0.15);osc.start(ctx.currentTime);osc.stop(ctx.currentTime+0.15);}
+    else if(type==='complete'){const freqs=[523,659,784,1047];freqs.forEach((f,i)=>{const o2=ctx.createOscillator(),g2=ctx.createGain();o2.connect(g2);g2.connect(ctx.destination);o2.frequency.value=f;o2.type='sine';g2.gain.setValueAtTime(0,ctx.currentTime+i*0.12);g2.gain.linearRampToValueAtTime(0.2,ctx.currentTime+i*0.12+0.05);g2.gain.exponentialRampToValueAtTime(0.001,ctx.currentTime+i*0.12+0.25);o2.start(ctx.currentTime+i*0.12);o2.stop(ctx.currentTime+i*0.12+0.25);});}
+  } catch(e) {}
+}
+
+// ── TTS ──
+const TTS_KEY = 'AIzaSyCF5QGVmfCdFMi4-7sFqt9Dt_m5zFskQD0';
+let curAudio = null;
+async function speak(text, lang) {
+  if(lang !== 'en') return;
+  try {
+    if(curAudio){curAudio.pause();curAudio=null;}
+    const r = await fetch(`https://texttospeech.googleapis.com/v1/text:synthesize?key=${TTS_KEY}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({input:{text},voice:{languageCode:'en-US',name:'en-US-Standard-D'},audioConfig:{audioEncoding:'MP3',speakingRate:0.9}})});
+    const d = await r.json();
+    if(d.audioContent){curAudio=new Audio('data:audio/mp3;base64,'+d.audioContent);curAudio.play();}
+  } catch(e) { try{const u=new SpeechSynthesisUtterance(text);u.lang='en-US';speechSynthesis.speak(u);}catch(e2){} }
+}
+
+// ── THEME ──
+let isDark = localStorage.getItem('wm_beg_theme')==='dark';
+function applyTheme(){document.documentElement.setAttribute('data-theme',isDark?'dark':'light');document.getElementById('themeBtn').textContent=isDark?'☀️':'🌙';}
+function toggleTheme(){playSound('tap');isDark=!isDark;localStorage.setItem('wm_beg_theme',isDark?'dark':'light');applyTheme();}
+
+// ── SUPABASE ──
+const SUPABASE_URL = 'https://oxcxoyyauvztcqlzghhg.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_iVY8SHjXi2ZAU2OIMWJC1A_sGR_guFE';
+let supabaseClient = null;
+// Load Supabase SDK dynamically
+(function(){
+  const s = document.createElement('script');
+  s.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js';
+  s.onload = () => { try { supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_KEY); } catch(e){} };
+  document.head.appendChild(s);
+})();
+
+// ── FALLBACK DATA ──
+let topics = [];
+const TOPICS_FALLBACK = [
+{id:'medicine',emoji:'💊',title:'Medicine',sort_order:1,words:[
+  {en:'To cure',ru:'Вылечивать',uz:'Davolash',word_type:'verb'},
+  {en:'To treat',ru:'Лечить',uz:'Muolaja qilish',word_type:'verb'},
+  {en:'To heal',ru:'Исцелять',uz:'Shifobaxsh bo\'lish',word_type:'verb'},
+  {en:'Physician',ru:'Врач, доктор',uz:'Shifokor',word_type:'noun'},
+  {en:'Medicine',ru:'Лекарство / медицина',uz:'Dori / tibbiyot',word_type:'noun'},
+  {en:'Pills',ru:'Таблетки',uz:'Tabletkalar',word_type:'noun'},
+  {en:'Medication',ru:'Медикамент',uz:'Dori-darmon',word_type:'noun'},
+  {en:'Drug',ru:'Препарат / наркотик',uz:'Dori / giyohvand modda',word_type:'noun'},
+  {en:'Remedy',ru:'Средство лечения',uz:'Davo vositasi',word_type:'noun'},
+  {en:'Treatment',ru:'Лечение',uz:'Davolash',word_type:'noun'},
+  {en:'Panacea',ru:'Панацея, универсальное средство',uz:'Barcha dardga davo',word_type:'noun'},
+  {en:'Healthcare',ru:'Здравоохранение',uz:'Sog\'liqni saqlash',word_type:'noun'},
+  {en:'Syringe',ru:'Шприц',uz:'Igna, shprits',word_type:'noun'},
+  {en:'Injection',ru:'Укол, инъекция',uz:'Ukol, in\'ektsiya',word_type:'noun'},
+  {en:'Vaccination',ru:'Вакцинация',uz:'Emlash',word_type:'noun'},
+  {en:'Immunization',ru:'Иммунизация',uz:'Immunizatsiya',word_type:'noun'},
+  {en:'Virus',ru:'Вирус',uz:'Virus',word_type:'noun'},
+  {en:'Bacteria',ru:'Бактерия',uz:'Bakteriya',word_type:'noun'},
+  {en:'Epidemic',ru:'Эпидемия',uz:'Epidemiya',word_type:'noun'},
+  {en:'Infection',ru:'Инфекция, заражение',uz:'Yuqumli kasallik',word_type:'noun'},
+  {en:'Lethal',ru:'Смертельный',uz:'O\'ldiruvchi',word_type:'adj'},
+  {en:'Incurable',ru:'Неизлечимый',uz:'Davolab bo\'lmaydigan',word_type:'adj'},
+  {en:'Terminal',ru:'Неизлечимо больной',uz:'So\'nggi bosqichdagi',word_type:'adj'},
+  {en:'Illness',ru:'Болезнь',uz:'Kasallik',word_type:'noun'},
+  {en:'Ailment',ru:'Недуг, болезнь',uz:'Kasallik, dard',word_type:'noun'},
+  {en:'To vaccinate',ru:'Прививать, вакцинировать',uz:'Emlash',word_type:'verb'},
+  {en:'To immunize',ru:'Иммунизировать',uz:'Immunizatsiya qilish',word_type:'verb'},
+  {en:'To recover from',ru:'Выздороветь после',uz:'Tuzalib ketish',word_type:'phrase'},
+  {en:'To keep fit',ru:'Поддерживать форму',uz:'Jismoniy shaklda bo\'lish',word_type:'phrase'},
+  {en:'Medical insurance',ru:'Медицинская страховка',uz:'Tibbiy sug\'urta',word_type:'phrase'},
+  {en:'Bandage',ru:'Бинт',uz:'Bog\'lam',word_type:'noun'},
+  {en:'First aid',ru:'Первая помощь',uz:'Birinchi yordam',word_type:'phrase'},
+  {en:'Ambulance',ru:'Скорая помощь',uz:'Tez yordam',word_type:'noun'},
+  {en:'Placebo',ru:'Плацебо',uz:'Platsebo',word_type:'noun'},
+  {en:'Plasma',ru:'Плазма',uz:'Plazma',word_type:'noun'},
+  {en:'Lung cancer',ru:'Рак лёгких',uz:'O\'pka saratoni',word_type:'phrase'},
+  {en:'Mental disorder',ru:'Психическое расстройство',uz:'Ruhiy kasallik',word_type:'phrase'},
+  {en:'Insomnia',ru:'Бессонница',uz:'Uyqusizlik',word_type:'noun'},
+  {en:'Amnesia',ru:'Амнезия',uz:'Amneziya',word_type:'noun'},
+  {en:'High blood pressure',ru:'Высокое давление',uz:'Qon bosimi yuqori',word_type:'phrase'},
+  {en:'Heart attack',ru:'Сердечный приступ',uz:'Yurak xurujи',word_type:'phrase'},
+  {en:'Surgery',ru:'Хирургия, операция',uz:'Jarrohlik, operatsiya',word_type:'noun'},
+  {en:'Surgeon',ru:'Хирург',uz:'Jarrohi',word_type:'noun'},
+  {en:'Therapy',ru:'Терапия, лечение',uz:'Terapiya',word_type:'noun'},
+  {en:'Therapist',ru:'Терапевт',uz:'Terapevt',word_type:'noun'},
+  {en:'Kidney',ru:'Почка',uz:'Buyrak',word_type:'noun'},
+  {en:'Liver',ru:'Печень',uz:'Jigar',word_type:'noun'},
+  {en:'Respiration',ru:'Дыхание',uz:'Nafas olish',word_type:'noun'},
+  {en:'Rehabilitation',ru:'Реабилитация',uz:'Reabilitatsiya',word_type:'noun'},
+  {en:'Food poisoning',ru:'Пищевое отравление',uz:'Oziq-ovqat zaharlanishi',word_type:'phrase'},
+  {en:'Anesthesia',ru:'Анестезия',uz:'Anesteziya',word_type:'noun'},
+]},
+{id:'sports',emoji:'⚽',title:'Sports',sort_order:2,words:[
+  {en:'To keep fit',ru:'Поддерживать форму',uz:'Jismoniy shaklda bo\'lish',word_type:'phrase'},
+  {en:'To exercise',ru:'Тренироваться, упражняться',uz:'Mashq qilish',word_type:'verb'},
+  {en:'Strenuous exercise',ru:'Интенсивная тренировка',uz:'Og\'ir mashq',word_type:'phrase'},
+  {en:'To get into shape',ru:'Привести себя в форму',uz:'Shaklga kirish',word_type:'phrase'},
+  {en:'To warm up',ru:'Разминаться',uz:'Isitish',word_type:'phrase'},
+  {en:'To cool down',ru:'Заминаться',uz:'Sovitish',word_type:'phrase'},
+  {en:'Training',ru:'Тренировка',uz:'Trenirovka',word_type:'noun'},
+  {en:'Fitness programme',ru:'Фитнес-программа',uz:'Fitnes dasturi',word_type:'phrase'},
+  {en:'To work out',ru:'Тренироваться',uz:'Mashq qilish',word_type:'phrase'},
+  {en:'Boot camp',ru:'Интенсивные тренировки',uz:'Intensiv mashg\'ulot',word_type:'phrase'},
+  {en:'Sports facilities',ru:'Спортивные объекты',uz:'Sport inshootlari',word_type:'phrase'},
+  {en:'Stadium',ru:'Стадион',uz:'Stadion',word_type:'noun'},
+  {en:'Gym',ru:'Спортзал',uz:'Sport zali',word_type:'noun'},
+  {en:'Athletics track',ru:'Беговая дорожка',uz:'Yugurish yo\'lagi',word_type:'phrase'},
+  {en:'Athlete',ru:'Спортсмен, атлет',uz:'Sportchi, atlet',word_type:'noun'},
+  {en:'Coach',ru:'Тренер',uz:'Murabbiy',word_type:'noun'},
+  {en:'Referee',ru:'Судья (в спорте)',uz:'Hakam',word_type:'noun'},
+  {en:'To set a record',ru:'Установить рекорд',uz:'Rekord o\'rnatish',word_type:'phrase'},
+  {en:'To break a record',ru:'Побить рекорд',uz:'Rekordni sindirish',word_type:'phrase'},
+  {en:'Championship',ru:'Чемпионат',uz:'Chempionat',word_type:'noun'},
+  {en:'Tournament',ru:'Турнир',uz:'Turnir',word_type:'noun'},
+  {en:'Football',ru:'Футбол',uz:'Futbol',word_type:'noun'},
+  {en:'Basketball',ru:'Баскетбол',uz:'Basketbol',word_type:'noun'},
+  {en:'Swimming',ru:'Плавание',uz:'Suzish',word_type:'noun'},
+  {en:'Cycling',ru:'Велоспорт',uz:'Velosport',word_type:'noun'},
+  {en:'Marathon',ru:'Марафон',uz:'Marafon',word_type:'noun'},
+  {en:'Weightlifting',ru:'Тяжёлая атлетика',uz:'Og\'ir atletika',word_type:'noun'},
+  {en:'Yoga',ru:'Йога',uz:'Yoga',word_type:'noun'},
+  {en:'Boxing',ru:'Бокс',uz:'Boks',word_type:'noun'},
+  {en:'Competitive',ru:'Конкурентный, соревновательный',uz:'Raqobatli',word_type:'adj'},
+  {en:'To compete',ru:'Соревноваться',uz:'Musobaqa qilish',word_type:'verb'},
+  {en:'To score',ru:'Забить, набрать очки',uz:'Gol urish, ball to\'plash',word_type:'verb'},
+  {en:'A draw',ru:'Ничья',uz:'Durrang',word_type:'noun'},
+  {en:'Injury',ru:'Травма',uz:'Jarohat',word_type:'noun'},
+  {en:'Amateur',ru:'Любитель',uz:'Havaskor',word_type:'noun'},
+  {en:'Professional',ru:'Профессионал',uz:'Professional',word_type:'noun'},
+  {en:'Supporter / Fan',ru:'Болельщик, фанат',uz:'Muxlis, fanat',word_type:'noun'},
+  {en:'Underdog',ru:'Аутсайдер',uz:'Kuchsiz tomon',word_type:'noun'},
+  {en:'Neck and neck',ru:'Ноздря в ноздрю (поровну)',uz:'Teng holatda',word_type:'phrase'},
+]},
+{id:'unit1',emoji:'🐬',title:'Unit 1 — Animals & Nature',sort_order:3,words:[
+  {en:'Reserve',ru:'Заповедник / резерв',uz:'Qo\'riqxona / zaxira',word_type:'noun'},
+  {en:'Mammal',ru:'Млекопитающее',uz:'Sut emizuvchi',word_type:'noun'},
+  {en:'Intelligent',ru:'Умный, интеллектуальный',uz:'Aqlli, ziyrak',word_type:'adj'},
+  {en:'To communicate',ru:'Общаться, коммуницировать',uz:'Muloqot qilish',word_type:'verb'},
+  {en:'Social',ru:'Социальный, общественный',uz:'Ijtimoiy',word_type:'adj'},
+  {en:'To escape',ru:'Убегать, спасаться',uz:'Qochib ketish',word_type:'verb'},
+  {en:'Behavior',ru:'Поведение',uz:'Xulq-atvor',word_type:'noun'},
+  {en:'To breed',ru:'Размножаться, разводить',uz:'Ko\'payish',word_type:'verb'},
+  {en:'To protect',ru:'Защищать',uz:'Himoya qilish',word_type:'verb'},
+  {en:'Conservation',ru:'Охрана природы',uz:'Tabiatni muhofaza qilish',word_type:'noun'},
+  {en:'To predict',ru:'Предсказывать',uz:'Bashorat qilish',word_type:'verb'},
+  {en:'Wings',ru:'Крылья',uz:'Qanotlar',word_type:'noun'},
+  {en:'Giant',ru:'Гигантский, огромный',uz:'Ulkan, gigant',word_type:'adj'},
+  {en:'To identify',ru:'Определять, идентифицировать',uz:'Aniqlash',word_type:'verb'},
+  {en:'Performance',ru:'Выступление, исполнение',uz:'Ijro, ko\'rsatuv',word_type:'noun'},
+  {en:'Creative',ru:'Творческий',uz:'Ijodiy',word_type:'adj'},
+  {en:'To earn',ru:'Зарабатывать',uz:'Ishlash, topish',word_type:'verb'},
+  {en:'To bark',ru:'Лаять',uz:'Hurish',word_type:'verb'},
+  {en:'To produce',ru:'Производить',uz:'Ishlab chiqarish',word_type:'verb'},
+  {en:'To treat',ru:'Относиться / лечить',uz:'Muomala qilish / davolash',word_type:'verb'},
+]},
+{id:'unit2',emoji:'🌍',title:'Unit 2 — Travel & Adventure',sort_order:4,words:[
+  {en:'Adventurous',ru:'Смелый, любящий приключения',uz:'Jasur, sarguzashtsevar',word_type:'adj'},
+  {en:'To explore',ru:'Исследовать',uz:'O\'rganish, tadqiq qilish',word_type:'verb'},
+  {en:'Ancient',ru:'Древний',uz:'Qadimiy',word_type:'adj'},
+  {en:'Ruins',ru:'Руины, развалины',uz:'Xarobalar',word_type:'noun'},
+  {en:'To reach',ru:'Достичь, добраться',uz:'Yetib borish',word_type:'verb'},
+  {en:'To return',ru:'Вернуться',uz:'Qaytish',word_type:'verb'},
+  {en:'To advise',ru:'Советовать',uz:'Maslahat berish',word_type:'verb'},
+  {en:'Island',ru:'Остров',uz:'Orol',word_type:'noun'},
+  {en:'Snorkeling',ru:'Снорклинг (плавание с маской)',uz:'Shnorkling',word_type:'noun'},
+  {en:'Exciting',ru:'Захватывающий, волнующий',uz:'Hayajonli',word_type:'adj'},
+  {en:'Dangerous',ru:'Опасный',uz:'Xavfli',word_type:'adj'},
+  {en:'To climb',ru:'Взбираться, карабкаться',uz:'Chiqish, tirmaship chiqish',word_type:'verb'},
+  {en:'Brave',ru:'Смелый, храбрый',uz:'Jasur, mard',word_type:'adj'},
+  {en:'Famous',ru:'Известный, знаменитый',uz:'Mashhur',word_type:'adj'},
+  {en:'Weather',ru:'Погода',uz:'Ob-havo',word_type:'noun'},
+  {en:'To camp',ru:'Ночевать в палатке',uz:'Chodir tikib yashash',word_type:'verb'},
+  {en:'Route',ru:'Маршрут, путь',uz:'Yo\'nalish, marshrut',word_type:'noun'},
+  {en:'Local',ru:'Местный',uz:'Mahalliy',word_type:'adj'},
+  {en:'Nation',ru:'Нация, народ',uz:'Millat, xalq',word_type:'noun'},
+  {en:'Ability',ru:'Способность, умение',uz:'Qobiliyat, mahorat',word_type:'noun'},
+]},
+{id:'unit3',emoji:'🎵',title:'Unit 3 — Society & Music',sort_order:5,words:[
+  {en:'Discrimination',ru:'Дискриминация',uz:'Kamsitish, diskriminatsiya',word_type:'noun'},
+  {en:'Tolerance',ru:'Терпимость, толерантность',uz:'Bag\'rikenglik',word_type:'noun'},
+  {en:'Peace',ru:'Мир, покой',uz:'Tinchlik',word_type:'noun'},
+  {en:'Attitude',ru:'Отношение, позиция',uz:'Munosabat, pozitsiya',word_type:'noun'},
+  {en:'To vote',ru:'Голосовать',uz:'Ovoz berish',word_type:'verb'},
+  {en:'To influence',ru:'Влиять',uz:'Ta\'sir qilish',word_type:'verb'},
+  {en:'Genre',ru:'Жанр',uz:'Janr',word_type:'noun'},
+  {en:'Emotion',ru:'Эмоция, чувство',uz:'His-tuyg\'u, emosiya',word_type:'noun'},
+  {en:'To improve',ru:'Улучшать',uz:'Yaxshilash',word_type:'verb'},
+  {en:'To concentrate',ru:'Сосредоточиться',uz:'Diqqatni jamlash',word_type:'verb'},
+  {en:'Illness',ru:'Болезнь',uz:'Kasallik',word_type:'noun'},
+  {en:'Memory',ru:'Память',uz:'Xotira',word_type:'noun'},
+  {en:'To express',ru:'Выражать',uz:'Ifodalash',word_type:'verb'},
+  {en:'To ban',ru:'Запрещать',uz:'Taqiqlash',word_type:'verb'},
+  {en:'To invent',ru:'Изобретать',uz:'Ixtiro qilish',word_type:'verb'},
+  {en:'Relationship',ru:'Отношения',uz:'Munosabatlar',word_type:'noun'},
+  {en:'Worldwide',ru:'По всему миру',uz:'Butun dunyo bo\'ylab',word_type:'adv'},
+  {en:'Movement',ru:'Движение (социальное)',uz:'Harakat (ijtimoiy)',word_type:'noun'},
+  {en:'To boost',ru:'Усилить, поднять',uz:'Kuchaytirish, oshirish',word_type:'verb'},
+  {en:'Enjoyable',ru:'Приятный, удовольствие',uz:'Yoqimli, zavqli',word_type:'adj'},
+]},
+{id:'unit4',emoji:'🚀',title:'Unit 4 — Space & Science',sort_order:6,words:[
+  {en:'To exist',ru:'Существовать',uz:'Mavjud bo\'lish',word_type:'verb'},
+  {en:'To survive',ru:'Выживать',uz:'Omon qolish',word_type:'verb'},
+  {en:'Environment',ru:'Окружающая среда',uz:'Atrof-muhit',word_type:'noun'},
+  {en:'Society',ru:'Общество',uz:'Jamiyat',word_type:'noun'},
+  {en:'Expensive',ru:'Дорогой',uz:'Qimmat',word_type:'adj'},
+  {en:'Journey',ru:'Путешествие',uz:'Sayohat',word_type:'noun'},
+  {en:'Surface',ru:'Поверхность',uz:'Sirt, yuzasi',word_type:'noun'},
+  {en:'Mission',ru:'Миссия',uz:'Missiya',word_type:'noun'},
+  {en:'Spacecraft',ru:'Космический корабль',uz:'Kosmik kemasi',word_type:'noun'},
+  {en:'Satellite',ru:'Спутник',uz:'Sun\'iy yo\'ldosh',word_type:'noun'},
+  {en:'To launch',ru:'Запускать',uz:'Ishga tushirish',word_type:'verb'},
+  {en:'To repair',ru:'Ремонтировать',uz:'Ta\'mirlash',word_type:'verb'},
+  {en:'Independent',ru:'Независимый',uz:'Mustaqil',word_type:'adj'},
+  {en:'To prepare',ru:'Готовить, подготавливать',uz:'Tayyorlash',word_type:'verb'},
+  {en:'To benefit',ru:'Приносить пользу',uz:'Foyda keltirish',word_type:'verb'},
+  {en:'To establish',ru:'Основывать, устанавливать',uz:'Tashkil etish',word_type:'verb'},
+  {en:'Distant',ru:'Далёкий, отдалённый',uz:'Uzoq, olisda',word_type:'adj'},
+  {en:'Concept',ru:'Концепция, понятие',uz:'Tushuncha, konsepsiya',word_type:'noun'},
+  {en:'Smooth',ru:'Гладкий, плавный',uz:'Silliq, tekis',word_type:'adj'},
+  {en:'Landing',ru:'Приземление, посадка',uz:'Qo\'nish',word_type:'noun'},
+]},
+{id:'unit5',emoji:'🏙️',title:'Unit 5 — Urban Life',sort_order:7,words:[
+  {en:'Entertainment',ru:'Развлечение',uz:'Ko\'ngil ochar tadbirlar',word_type:'noun'},
+  {en:'Powerful',ru:'Мощный, влиятельный',uz:'Kuchli, ta\'sirli',word_type:'adj'},
+  {en:'Potential',ru:'Потенциал',uz:'Salohiyat, imkoniyat',word_type:'noun'},
+  {en:'Influence',ru:'Влияние',uz:'Ta\'sir',word_type:'noun'},
+  {en:'Urban area',ru:'Городская зона',uz:'Shahar hududi',word_type:'phrase'},
+  {en:'Poverty',ru:'Бедность, нищета',uz:'Qashshoqlik',word_type:'noun'},
+  {en:'Crime rate',ru:'Уровень преступности',uz:'Jinoyatchilik darajasi',word_type:'phrase'},
+  {en:'Resident',ru:'Житель, резидент',uz:'Yashovchi',word_type:'noun'},
+  {en:'To provide',ru:'Обеспечивать, предоставлять',uz:'Ta\'minlash',word_type:'verb'},
+  {en:'Society',ru:'Общество',uz:'Jamiyat',word_type:'noun'},
+  {en:'To skyrocket',ru:'Резко расти (о ценах)',uz:'Keskin oshib ketish',word_type:'verb'},
+  {en:'To solve',ru:'Решать (проблему)',uz:'Hal qilish',word_type:'verb'},
+  {en:'Evidence',ru:'Доказательство, свидетельство',uz:'Dalil, isbot',word_type:'noun'},
+  {en:'To develop',ru:'Развивать',uz:'Rivojlantirish',word_type:'verb'},
+  {en:'To remain',ru:'Оставаться',uz:'Qolish',word_type:'verb'},
+  {en:'Skyscraper',ru:'Небоскрёб',uz:'Osmono\'par bino',word_type:'noun'},
+  {en:'High-rise building',ru:'Высотное здание',uz:'Ko\'p qavatli bino',word_type:'phrase'},
+  {en:'To attract',ru:'Привлекать',uz:'Jalb qilish',word_type:'verb'},
+  {en:'Memorable',ru:'Запоминающийся',uz:'Esda qolarli',word_type:'adj'},
+  {en:'To highlight',ru:'Выделять, подчёркивать',uz:'Ta\'kidlash',word_type:'verb'},
+]},
+{id:'unit6',emoji:'🐛',title:'Unit 6 — Insects & Biology',sort_order:8,words:[
+  {en:'Tiny',ru:'Крошечный, маленький',uz:'Juda kichik',word_type:'adj'},
+  {en:'Soil',ru:'Почва, земля',uz:'Tuproq',word_type:'noun'},
+  {en:'Insects',ru:'Насекомые',uz:'Hasharotlar',word_type:'noun'},
+  {en:'Creature',ru:'Существо, тварь',uz:'Jonzot',word_type:'noun'},
+  {en:'Cycle',ru:'Цикл',uz:'Davr, sikl',word_type:'noun'},
+  {en:'Nutrients',ru:'Питательные вещества',uz:'Ozuqa moddalari',word_type:'noun'},
+  {en:'Species',ru:'Вид (биологический)',uz:'Tur (biologik)',word_type:'noun'},
+  {en:'Diversity',ru:'Разнообразие',uz:'Xilma-xillik',word_type:'noun'},
+  {en:'Precious',ru:'Ценный, драгоценный',uz:'Qimmatbaho',word_type:'adj'},
+  {en:'Harmful',ru:'Вредный',uz:'Zararli',word_type:'adj'},
+  {en:'Harmless',ru:'Безвредный',uz:'Zararsiz',word_type:'adj'},
+  {en:'To cause',ru:'Вызывать, причинять',uz:'Keltirib chiqarish',word_type:'verb'},
+  {en:'To restore',ru:'Восстанавливать',uz:'Tiklash',word_type:'verb'},
+  {en:'To depend',ru:'Зависеть',uz:'Bog\'liq bo\'lish',word_type:'verb'},
+  {en:'Well-being',ru:'Благополучие',uz:'Farovonlik',word_type:'noun'},
+  {en:'Invisible',ru:'Невидимый',uz:'Ko\'rinmas',word_type:'adj'},
+  {en:'Viral',ru:'Вирусный',uz:'Viral',word_type:'adj'},
+  {en:'Flu',ru:'Грипп',uz:'Gripp',word_type:'noun'},
+  {en:'Coral reef',ru:'Коралловый риф',uz:'Marjon rifi',word_type:'phrase'},
+  {en:'To digest',ru:'Переваривать',uz:'Hazm qilish',word_type:'verb'},
+]},
+{id:'unit7',emoji:'🦕',title:'Unit 7 — Dinosaurs & Extinct Animals',sort_order:9,words:[
+  {en:'Extinct',ru:'Вымерший',uz:'Yo\'q bo\'lib ketgan',word_type:'adj'},
+  {en:'Predator',ru:'Хищник',uz:'Yirtqich',word_type:'noun'},
+  {en:'To measure',ru:'Измерять',uz:'O\'lchash',word_type:'verb'},
+  {en:'To disappear',ru:'Исчезать',uz:'Yo\'qolish',word_type:'verb'},
+  {en:'Descendant',ru:'Потомок',uz:'Avlod, nasl',word_type:'noun'},
+  {en:'Persuasive',ru:'Убедительный',uz:'Ishontiruvchi',word_type:'adj'},
+  {en:'Believable',ru:'Правдоподобный',uz:'Ishonchli',word_type:'adj'},
+  {en:'To defend',ru:'Защищать, отстаивать',uz:'Himoya qilish',word_type:'verb'},
+  {en:'Protection',ru:'Защита',uz:'Himoya',word_type:'noun'},
+  {en:'To attack',ru:'Нападать',uz:'Hujum qilish',word_type:'verb'},
+  {en:'Mystery',ru:'Тайна, загадка',uz:'Sir, jumboq',word_type:'noun'},
+  {en:'Length',ru:'Длина',uz:'Uzunlik',word_type:'noun'},
+  {en:'Appearance',ru:'Внешность, появление',uz:'Tashqi ko\'rinish',word_type:'noun'},
+  {en:'Fossils',ru:'Окаменелости',uz:'Qotib qolgan qoldiqlar',word_type:'noun'},
+  {en:'To estimate',ru:'Оценивать приблизительно',uz:'Taxminlash',word_type:'verb'},
+  {en:'Skull',ru:'Череп',uz:'Bosh suyagi',word_type:'noun'},
+  {en:'Claws',ru:'Когти',uz:'Tirnoqlar',word_type:'noun'},
+  {en:'Reptile',ru:'Рептилия',uz:'Sudralib yuruvchi',word_type:'noun'},
+  {en:'Hunter',ru:'Охотник',uz:'Ovchi',word_type:'noun'},
+  {en:'Terrible',ru:'Ужасный',uz:'Dahshatli',word_type:'adj'},
+]},
+{id:'unit8',emoji:'📖',title:'Unit 8 — Literature & Fairy Tales',sort_order:10,words:[
+  {en:'Castle',ru:'Замок',uz:'Qal\'a',word_type:'noun'},
+  {en:'Palace',ru:'Дворец',uz:'Saroy',word_type:'noun'},
+  {en:'Inspiration',ru:'Вдохновение',uz:'Ilhom',word_type:'noun'},
+  {en:'Author',ru:'Автор',uz:'Muallif',word_type:'noun'},
+  {en:'To memorize',ru:'Запоминать, учить наизусть',uz:'Yodlash',word_type:'verb'},
+  {en:'To publish',ru:'Публиковать, издавать',uz:'Nashr qilish',word_type:'verb'},
+  {en:'To collect',ru:'Собирать, коллекционировать',uz:'Yig\'ish',word_type:'verb'},
+  {en:'Evil',ru:'Злой, зло',uz:'Yovuz, yomonlik',word_type:'adj'},
+  {en:'Magical',ru:'Волшебный, магический',uz:'Sehrli',word_type:'adj'},
+  {en:'Scary',ru:'Страшный, пугающий',uz:'Dahshatli, qo\'rqinchli',word_type:'adj'},
+  {en:'Adult',ru:'Взрослый',uz:'Kattalar',word_type:'noun'},
+  {en:'A moral',ru:'Мораль (сказки)',uz:'Xulosa, moral',word_type:'noun'},
+  {en:'Characters',ru:'Персонажи',uz:'Qahramonlar',word_type:'noun'},
+  {en:'Once upon a time',ru:'Однажды, жили-были',uz:'Bir bor edi, bir yo\'q edi',word_type:'phrase'},
+  {en:'Misfortune',ru:'Несчастье, беда',uz:'Baxtsizlik, kulfat',word_type:'noun'},
+  {en:'Clever',ru:'Умный, хитрый',uz:'Aqlli, ziyrak',word_type:'adj'},
+  {en:'To recognize',ru:'Узнавать, распознавать',uz:'Tanib olish',word_type:'verb'},
+  {en:'Suddenly',ru:'Внезапно, вдруг',uz:'To\'satdan',word_type:'adv'},
+  {en:'Community',ru:'Сообщество, общество',uz:'Jamoa, hamjamiyat',word_type:'noun'},
+  {en:'Youth',ru:'Молодёжь, юность',uz:'Yoshlar, yoshlik',word_type:'noun'},
+]},
+{id:'unit9',emoji:'🔍',title:'Unit 9 — Law & Crime',sort_order:11,words:[
+  {en:'Illegal',ru:'Незаконный',uz:'Noqonuniy',word_type:'adj'},
+  {en:'Law',ru:'Закон',uz:'Qonun',word_type:'noun'},
+  {en:'To preserve',ru:'Сохранять, защищать',uz:'Saqlash, himoya qilish',word_type:'verb'},
+  {en:'Valuable',ru:'Ценный',uz:'Qimmatli',word_type:'adj'},
+  {en:'Rare',ru:'Редкий',uz:'Noyob',word_type:'adj'},
+  {en:'To search',ru:'Искать, обыскивать',uz:'Qidirish, tintish',word_type:'verb'},
+  {en:'Safety measures',ru:'Меры безопасности',uz:'Xavfsizlik choralari',word_type:'phrase'},
+  {en:'A lawyer',ru:'Адвокат, юрист',uz:'Advokat, yurist',word_type:'noun'},
+  {en:'A hacker',ru:'Хакер',uz:'Xaker',word_type:'noun'},
+  {en:'Permission',ru:'Разрешение',uz:'Ruxsat',word_type:'noun'},
+  {en:'Crime scene',ru:'Место преступления',uz:'Jinoyat joyi',word_type:'phrase'},
+  {en:'Wildfire',ru:'Лесной пожар',uz:'Yong\'in',word_type:'noun'},
+  {en:'Equipment',ru:'Снаряжение, оборудование',uz:'Asbob-uskunalar',word_type:'noun'},
+  {en:'Occupation',ru:'Профессия, занятие',uz:'Kasb, mashg\'ulot',word_type:'noun'},
+  {en:'Tough',ru:'Тяжёлый, крепкий',uz:'Qiyin, kuchli',word_type:'adj'},
+  {en:'Accidents',ru:'Несчастные случаи, аварии',uz:'Baxtsiz hodisalar',word_type:'noun'},
+  {en:'To locate',ru:'Находить, определять местоположение',uz:'Joylashuvini aniqlash',word_type:'verb'},
+  {en:'Approximate',ru:'Приблизительный',uz:'Taxminiy',word_type:'adj'},
+  {en:'Limited',ru:'Ограниченный',uz:'Cheklangan',word_type:'adj'},
+  {en:'Treasure',ru:'Сокровище',uz:'Xazina',word_type:'noun'},
+]},
+{id:'unit10',emoji:'🏺',title:'Unit 10 — Archaeology',sort_order:12,words:[
+  {en:'Clay',ru:'Глина',uz:'Loy',word_type:'noun'},
+  {en:'Soldier',ru:'Солдат, воин',uz:'Askar, jangchi',word_type:'noun'},
+  {en:'Discovery',ru:'Открытие, находка',uz:'Kashfiyot, topilma',word_type:'noun'},
+  {en:'Artifacts',ru:'Артефакты, предметы старины',uz:'Artifaktlar',word_type:'noun'},
+  {en:'Archaeologist',ru:'Археолог',uz:'Arxeolog',word_type:'noun'},
+  {en:'Tomb',ru:'Гробница, могила',uz:'Maqbara, qabr',word_type:'noun'},
+  {en:'Decade',ru:'Десятилетие',uz:'O\'n yillik',word_type:'noun'},
+  {en:'To accomplish',ru:'Достигать, выполнять',uz:'Erishish, bajarish',word_type:'verb'},
+  {en:'Excavation',ru:'Раскопки',uz:'Qazish ishlari',word_type:'noun'},
+  {en:'To reveal',ru:'Раскрывать, обнаруживать',uz:'Ochish, aniqlash',word_type:'verb'},
+  {en:'To preserve',ru:'Сохранять',uz:'Saqlash',word_type:'verb'},
+  {en:'To restore',ru:'Восстанавливать',uz:'Tiklash',word_type:'verb'},
+  {en:'Unique',ru:'Уникальный',uz:'Noyob, o\'ziga xos',word_type:'adj'},
+  {en:'Village',ru:'Деревня, село',uz:'Qishloq',word_type:'noun'},
+  {en:'To bury',ru:'Хоронить, закапывать',uz:'Ko\'mish',word_type:'verb'},
+  {en:'To confirm',ru:'Подтверждать',uz:'Tasdiqlash',word_type:'verb'},
+  {en:'Ordinary',ru:'Обычный, простой',uz:'Oddiy',word_type:'adj'},
+  {en:'Skeleton',ru:'Скелет',uz:'Skelet',word_type:'noun'},
+  {en:'Proud',ru:'Гордый',uz:'Mag\'rur',word_type:'adj'},
+  {en:'Pottery',ru:'Керамика, гончарное дело',uz:'Kulolchilik',word_type:'noun'},
+]},
+{id:'unit11',emoji:'🏴‍☠️',title:'Unit 11 — Pirates & Maritime',sort_order:13,isNew:true,words:[
+  {en:'Goods',ru:'Товары',uz:'Tovarlar',word_type:'noun'},
+  {en:'Weapons',ru:'Оружие',uz:'Qurollar',word_type:'noun'},
+  {en:'To trade',ru:'Торговать',uz:'Savdo qilish',word_type:'verb'},
+  {en:'Maritime',ru:'Морской',uz:'Dengizga oid',word_type:'adj'},
+  {en:'A ship',ru:'Корабль',uz:'Kema',word_type:'noun'},
+  {en:'Wooden',ru:'Деревянный',uz:'Yog\'ochdan yasalgan',word_type:'adj'},
+  {en:'Earrings',ru:'Серьги',uz:'Sirg\'alar',word_type:'noun'},
+  {en:'Equality',ru:'Равенство',uz:'Tenglik',word_type:'noun'},
+  {en:'To elect',ru:'Выбирать, избирать',uz:'Saylash',word_type:'verb'},
+  {en:'Fairly',ru:'Справедливо',uz:'Adolatli ravishda',word_type:'adv'},
+  {en:'Income',ru:'Доход',uz:'Daromad',word_type:'noun'},
+  {en:'Chests',ru:'Сундуки',uz:'Sandiqlar',word_type:'noun'},
+  {en:'To purchase',ru:'Покупать, приобретать',uz:'Sotib olish',word_type:'verb'},
+  {en:'An eye patch',ru:'Повязка на глаз',uz:'Ko\'z bog\'lami',word_type:'phrase'},
+  {en:'Disease',ru:'Болезнь, недуг',uz:'Kasallik',word_type:'noun'},
+  {en:'Seasickness',ru:'Морская болезнь',uz:'Dengiz kasalligi',word_type:'noun'},
+  {en:'Fearsome',ru:'Устрашающий, грозный',uz:'Dahshatli, qo\'rqinchli',word_type:'adj'},
+  {en:'To terrify',ru:'Пугать, ужасать',uz:'Qo\'rqitish',word_type:'verb'},
+  {en:'Treasure',ru:'Сокровище',uz:'Xazina',word_type:'noun'},
+  {en:'Rough',ru:'Грубый, жёсткий',uz:'Qo\'pol, dag\'al',word_type:'adj'},
+  {en:'A minority',ru:'Меньшинство',uz:'Ozchilik',word_type:'noun'},
+  {en:'Fierce',ru:'Свирепый, жестокий',uz:'Yovuz, shafqatsiz',word_type:'adj'},
+  {en:'A fleet',ru:'Флот, флотилия',uz:'Flot',word_type:'noun'},
+  {en:'Cruel',ru:'Жестокий',uz:'Shafqatsiz',word_type:'adj'},
+  {en:'To free',ru:'Освобождать',uz:'Ozod qilish',word_type:'verb'},
+  {en:'Waves',ru:'Волны',uz:'To\'lqinlar',word_type:'noun'},
+  {en:'In disguise',ru:'Под маскировкой, переодетый',uz:'Niqobda, yashirincha',word_type:'phrase'},
+  {en:'To pretend',ru:'Притворяться, делать вид',uz:'Ko\'rsatmachoqlik qilish',word_type:'verb'},
+  {en:'To sail',ru:'Плыть на корабле',uz:'Suzib borish',word_type:'verb'},
+  {en:'Coast',ru:'Побережье, берег',uz:'Qirg\'oq',word_type:'noun'},
+  {en:'To transfer',ru:'Передавать, переводить',uz:'O\'tkazish',word_type:'verb'},
+  {en:'Be in charge',ru:'Отвечать, руководить',uz:'Mas\'ul bo\'lish',word_type:'phrase'},
+  {en:'To expand',ru:'Расширять, распространять',uz:'Kengaytirish',word_type:'verb'},
+  {en:'Fearless',ru:'Бесстрашный',uz:'Qo\'rqmas',word_type:'adj'},
+  {en:'To target',ru:'Нацеливаться на',uz:'Nishon olish',word_type:'verb'},
+  {en:'Contemporary',ru:'Современный',uz:'Zamonaviy',word_type:'adj'},
+  {en:'To apprehend',ru:'Задерживать, арестовывать',uz:'Hibsga olish',word_type:'verb'},
+  {en:'To switch',ru:'Переключать, менять',uz:'Almashish, o\'zgartirish',word_type:'verb'},
+  {en:'Loot',ru:'Добыча, грабёж',uz:'O\'lja, talonchilik',word_type:'noun'},
+  {en:'Aspects',ru:'Аспекты, стороны',uz:'Jihatlar',word_type:'noun'},
+]},
+{id:'unit12',emoji:'🏔️',title:'Unit 12 — Mystery & Disappearance',sort_order:14,isNew:true,words:[
+  {en:'To vanish',ru:'Исчезать, пропадать',uz:'Yo\'qolib ketish',word_type:'verb'},
+  {en:'Mysterious',ru:'Загадочный, таинственный',uz:'Sirli, jumboqli',word_type:'adj'},
+  {en:'Oxygen',ru:'Кислород',uz:'Kislorod',word_type:'noun'},
+  {en:'Frostbite',ru:'Обморожение',uz:'Sovuq urishi',word_type:'noun'},
+  {en:'Oxygen tanks',ru:'Кислородные баллоны',uz:'Kislorod ballonlari',word_type:'phrase'},
+  {en:'Significant',ru:'Значительный, важный',uz:'Muhim, ahamiyatli',word_type:'adj'},
+  {en:'To achieve',ru:'Достигать, добиваться',uz:'Erishish',word_type:'verb'},
+  {en:'To proceed',ru:'Продолжать, двигаться вперёд',uz:'Davom ettirish',word_type:'verb'},
+  {en:'Doubtful',ru:'Сомнительный, неуверенный',uz:'Shubhali',word_type:'adj'},
+  {en:'To suffer',ru:'Страдать, терпеть',uz:'Azob chekish',word_type:'verb'},
+  {en:'Whatever',ru:'Что бы ни, всё равно',uz:'Qanday bo\'lmasin',word_type:'adv'},
+  {en:'A hero',ru:'Герой',uz:'Qahramon',word_type:'noun'},
+  {en:'Brave',ru:'Храбрый, смелый',uz:'Jasur, mard',word_type:'adj'},
+  {en:'Followed by',ru:'Затем, за которым следует',uz:'Keyin, orqasidan',word_type:'phrase'},
+  {en:'To evaluate',ru:'Оценивать',uz:'Baholash',word_type:'verb'},
+  {en:'Summit',ru:'Вершина, пик',uz:'Cho\'qqi, tepa',word_type:'noun'},
+  {en:'Blind',ru:'Слепой',uz:'Ko\'r',word_type:'adj'},
+  {en:'A path',ru:'Тропа, путь, дорожка',uz:'Yo\'l, so\'qmoq',word_type:'noun'},
+  {en:'Headache',ru:'Головная боль',uz:'Bosh og\'rig\'i',word_type:'noun'},
+  {en:'Takeoff',ru:'Взлёт, старт',uz:'Uchib ketish',word_type:'noun'},
+  {en:'To use up',ru:'Израсходовать, исчерпать',uz:'Sarflab qo\'yish',word_type:'verb'},
+  {en:'To approach',ru:'Приближаться, подходить',uz:'Yaqinlashish',word_type:'verb'},
+  {en:'To shine',ru:'Светить, блестеть',uz:'Porlash, yarqirash',word_type:'verb'},
+  {en:'A response',ru:'Ответ, реакция',uz:'Javob, munosabat',word_type:'noun'},
+  {en:'Efforts',ru:'Усилия, старания',uz:'Sa\'y-harakatlar',word_type:'noun'},
+  {en:'Flight',ru:'Полёт',uz:'Parvoz',word_type:'noun'},
+  {en:'Uninhabited',ru:'Необитаемый, безлюдный',uz:'Aholi yashamaydigan',word_type:'adj'},
+  {en:'An identity',ru:'Личность, идентичность',uz:'Shaxsiyat',word_type:'noun'},
+  {en:'Disappearance',ru:'Исчезновение',uz:'Yo\'qolish, g\'oyib bo\'lish',word_type:'noun'},
+  {en:'To run out of',ru:'Кончаться, исчерпываться',uz:'Tugab qolish',word_type:'phrase'},
+  {en:'To borrow',ru:'Брать взаймы, одалживать',uz:'Qarz olish',word_type:'verb'},
+  {en:'To revive',ru:'Оживлять, восстанавливать',uz:'Jonlantirish, tiklash',word_type:'verb'},
+  {en:'To head out',ru:'Выдвигаться, отправляться',uz:'Yo\'lga chiqish',word_type:'verb'},
+  {en:'To fake',ru:'Подделывать, притворяться',uz:'Soxtalashtirish',word_type:'verb'},
+  {en:'To murder',ru:'Убивать, совершать убийство',uz:'O\'ldirish, qotillik qilish',word_type:'verb'},
+  {en:'Presence',ru:'Присутствие, наличие',uz:'Mavjudlik, borlik',word_type:'noun'},
+  {en:'To crowd',ru:'Толпиться, теснить',uz:'To\'planish, g\'iq to\'lmoq',word_type:'verb'},
+  {en:'A scarf',ru:'Шарф',uz:'Sharf',word_type:'noun'},
+  {en:'Repair',ru:'Ремонт, починка',uz:'Ta\'mirlash',word_type:'noun'},
+]},
+];
+
+// ── FETCH FROM SUPABASE ──
+async function loadTopicsFromSupabase() {
+  if (!supabaseClient) return null;
+  try {
+    const { data: topicRows, error: topicErr } = await supabaseClient
+      .from('topics')
+      .select('id, emoji, title, is_new, sort_order')
+      .order('sort_order', { ascending: true });
+    if (topicErr || !topicRows || topicRows.length === 0) return null;
+
+    const { data: wordRows, error: wordErr } = await supabaseClient
+      .from('words')
+      .select('topic_id, en, ru, uz, word_type');
+    if (wordErr) return null;
+
+    const wordsByTopic = {};
+    (wordRows || []).forEach(w => {
+      if (!wordsByTopic[w.topic_id]) wordsByTopic[w.topic_id] = [];
+      wordsByTopic[w.topic_id].push({ en: w.en, ru: w.ru || '', uz: w.uz || '', word_type: w.word_type || '' });
+    });
+
+    return topicRows.map(t => ({
+      id: t.id, emoji: t.emoji || '📚', title: t.title,
+      isNew: t.is_new || false, words: wordsByTopic[t.id] || []
+    }));
+  } catch(e) { return null; }
+}
+
+// ── INIT ──
+async function initApp() {
+  const overlay = document.getElementById('loading-overlay');
+  // Wait a bit for Supabase SDK to load
+  await new Promise(r => setTimeout(r, 800));
+  try {
+    const remoteTopics = await loadTopicsFromSupabase();
+    topics = (remoteTopics && remoteTopics.length > 0) ? remoteTopics : TOPICS_FALLBACK;
+  } catch(e) { topics = TOPICS_FALLBACK; }
+  if(overlay) overlay.style.display = 'none';
+  applyTheme();
+  renderTopics();
+  updHomeStats();
+  checkLangOnStartup();
+}
+
+// ── COINS ──
+let coins = parseInt(localStorage.getItem('wfrp_beg_coins') || '0');
+function addCoins(n) { coins += n; if(coins < 0) coins = 0; localStorage.setItem('wfrp_beg_coins', coins); updCoinDisplay(); }
+function updCoinDisplay() { const el = document.getElementById('coinDisplay'); if(el) el.textContent = coins; }
+
+// ── PROGRESS ──
+function getS(w) {
+  const k = 'wfrp_beg_' + w.en.replace(/\s+/g,'_').toLowerCase();
+  try { return JSON.parse(localStorage.getItem(k)) || {level:0,seen:0}; } catch(e) { return {level:0,seen:0}; }
+}
+function setS(w, s) {
+  const k = 'wfrp_beg_' + w.en.replace(/\s+/g,'_').toLowerCase();
+  localStorage.setItem(k, JSON.stringify(s));
+}
+function allWords() { return topics.flatMap(t => t.words); }
+
+// ── MODE SELECTION ──
+let selMode = 'flashcard';
+function selectMode(el) {
+  document.querySelectorAll('.mode-card').forEach(c => c.classList.remove('active-mode'));
+  el.classList.add('active-mode');
+  selMode = el.dataset.mode;
+  playSound('tap');
+}
+
+// ── OVERLAY ──
+let oDir = 'en-ru', oTopics = [];
+function openOverlay(tid) {
+  playSound('tap');
+  const o = document.getElementById('overlay');
+  const t = tid === 'all' ? null : topics.find(x => x.id === tid);
+  document.getElementById('sheetTitle').textContent = t ? (t.emoji + ' ' + t.title) : '📚 All Topics';
+  document.getElementById('sheetSub').textContent = 'Choose direction and topics';
+  o.classList.add('open');
+  renderChips(tid);
+  applyLangUI();
+}
+function overlayBgClick(e) { if(e.target === document.getElementById('overlay')) closeOverlay(); }
+function closeOverlay() { document.getElementById('overlay').classList.remove('open'); }
+function pickDir(el) {
+  document.querySelectorAll('.dir-btn').forEach(b => b.classList.remove('sel'));
+  el.classList.add('sel'); oDir = el.dataset.d;
+}
+function renderChips(tid) {
+  const wrap = document.getElementById('chipsList');
+  wrap.innerHTML = '';
+  if(tid === 'all' || tid === 'last') {
+    oTopics = topics.map(t => t.id);
+    topics.forEach(t => {
+      const c = document.createElement('div');
+      c.className = 'chip sel'; c.textContent = t.emoji + ' ' + t.title; c.dataset.tid = t.id;
+      c.onclick = () => { c.classList.toggle('sel'); oTopics = [...wrap.querySelectorAll('.chip.sel')].map(x => x.dataset.tid); updChipCount(); };
+      wrap.appendChild(c);
+    });
+  } else {
+    oTopics = [tid];
+    topics.forEach(t => {
+      const c = document.createElement('div');
+      c.className = 'chip' + (t.id === tid ? ' sel' : ''); c.textContent = t.emoji + ' ' + t.title; c.dataset.tid = t.id;
+      c.onclick = () => { c.classList.toggle('sel'); oTopics = [...wrap.querySelectorAll('.chip.sel')].map(x => x.dataset.tid); updChipCount(); };
+      wrap.appendChild(c);
+    });
+  }
+  updChipCount();
+}
+function updChipCount() {
+  const sel = document.querySelectorAll('#chipsList .chip.sel').length;
+  document.getElementById('chipCount').textContent = sel + ' selected';
+}
+function startSession() {
+  if(!oTopics.length) { alert('Select at least one topic'); return; }
+  closeOverlay();
+  const pool = topics.filter(t => oTopics.includes(t.id)).flatMap(t => t.words);
+  if(!pool.length) return;
+  sesWords = shuffle([...pool]); sIdx = 0; sOk = 0; sFail = 0; wrongW = []; sDir = oDir; sMode = selMode;
+  if(sMode === 'flashcard') startFC(); else startDuo();
+}
+
+// ── SHUFFLE ──
+function shuffle(a) { for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a; }
+
+// ── SESSION STATE ──
+let sesWords=[], sIdx=0, sOk=0, sFail=0, wrongW=[], sDir='en-ru', sMode='flashcard';
+
+// ── FLASHCARD ──
+let isFlipped = false, fcQueue = [], fcRound = 1;
+function startFC() {
+  fcQueue = [...sesWords]; fcRound = 1; sIdx = 0; isFlipped = false;
+  showScreen('flashcard');
+  loadFC();
+}
+function loadFC() {
+  if(fcQueue.length === 0) { showResults(false); return; }
+  const w = fcQueue[sIdx % fcQueue.length];
+  isFlipped = false;
+  const fc = document.getElementById('flipCard');
+  fc.classList.remove('flipped');
+  const isFwd = sDir === 'en-ru';
+  document.getElementById('cfFrontBadge').textContent = isFwd ? '🇬🇧 English' : '🌐 Translation';
+  document.getElementById('fcWord').textContent = isFwd ? w.en : getW(w);
+  document.getElementById('fcTranslation').textContent = isFwd ? getW(w) : w.en;
+  // word type badge
+  const badge = document.getElementById('fcWordTypeBadge');
+  if(badge) badge.innerHTML = w.word_type ? `<span class="word-type-badge">${w.word_type}</span>` : '';
+  document.getElementById('fcTopic').textContent = topics.find(t => t.words.includes(w))?.title || '';
+  document.getElementById('fcRoundLbl').textContent = 'Round ' + fcRound;
+  document.getElementById('fcQueueInfo').textContent = fcQueue.length + ' cards remaining';
+  document.getElementById('fcCounter').textContent = (sIdx+1) + '/' + sesWords.length;
+  document.getElementById('fcProg').style.width = (sIdx / sesWords.length * 100) + '%';
+  document.getElementById('fcBtns').style.display = 'none';
+  document.getElementById('fcTapHint').style.display = 'block';
+  speak(isFwd ? w.en : getW(w), isFwd ? 'en' : 'other');
+}
+function flipCard() {
+  if(isFlipped) return;
+  isFlipped = true;
+  document.getElementById('flipCard').classList.add('flipped');
+  document.getElementById('fcBtns').style.display = 'flex';
+  document.getElementById('fcTapHint').style.display = 'none';
+  playSound('flip');
+  const w = fcQueue[sIdx % fcQueue.length];
+  const isFwd = sDir === 'en-ru';
+  speak(isFwd ? getW(w) : w.en, isFwd ? 'other' : 'en');
+}
+function rateCard(knows) {
+  const fc = document.getElementById('flipCard');
+  playSound(knows ? 'correct' : 'tap');
+  const w = fcQueue[sIdx % fcQueue.length];
+  const s = getS(w);
+  if(knows) { sOk++; s.level = Math.min(s.level + 1, 5); fcQueue.splice(sIdx % fcQueue.length, 1); }
+  else { sFail++; s.level = Math.max(s.level - 1, 0); wrongW.push(w); sIdx++; }
+  s.seen++; setS(w, s);
+  addCoins(knows ? 5 : 0);
+  
+  // Flip back first
+  isFlipped = false;
+  fc.classList.remove('flipped');
+  
+  // Wait for rotation to finish before updating text (ensures no blink)
+  setTimeout(() => {
+    if(fcQueue.length === 0) { showResults(false); return; }
+    loadFC();
+  }, 450); // Slightly less than transition (0.5s)
+}
+
+// ── DUO TEST ──
+let dtHearts = 3, dtXP = 0, dtStreak = 0, duoIdx = 0, duoSel = null, duoMatched = [], duoMatchSel = null, _lastGameOver = false;
+function startDuo() {
+  dtHearts = 3; dtXP = 0; dtStreak = 0; duoIdx = 0;
+  showScreen('duotest');
+  updHearts(); loadDuo();
+}
+function updHearts() {
+  const hc = document.getElementById('dtHearts');
+  hc.className = 'hearts' + (dtHearts === 1 ? ' danger' : '');
+  hc.innerHTML = [1,2,3].map(i => `<span class="heart${i > dtHearts ? ' lost' : ''}">❤️</span>`).join('');
+}
+function loadDuo() {
+  if(duoIdx >= sesWords.length) { showResults(false); return; }
+  const w = sesWords[duoIdx];
+  document.getElementById('dtProg').style.width = (duoIdx / sesWords.length * 100) + '%';
+  document.getElementById('duoProgTxt').textContent = (duoIdx+1) + ' / ' + sesWords.length;
+  document.getElementById('dtFeedback').className = 'feedback-bar';
+  document.getElementById('dtCheckBtn').style.display = 'block';
+  document.getElementById('dtContBtn').style.display = 'none';
+  document.getElementById('dtCheckBtn').disabled = true;
+  duoSel = null; duoMatchSel = null; duoMatched = [];
+  const r = Math.random();
+  if(r < 0.5) loadMCQ(w); else loadMCQ(w);
+}
+function loadMCQ(w) {
+  const isFwd = sDir === 'en-ru';
+  document.getElementById('dtTypeLabel').textContent = 'Translation';
+  document.getElementById('dtQuestion').textContent = isFwd ? w.en : getW(w);
+  // Show word type if available
+  const typeLabel = w.word_type ? ` <span style="font-size:0.7rem;color:var(--text3);font-weight:700">[${w.word_type}]</span>` : '';
+  document.getElementById('dtQuestion').innerHTML = (isFwd ? w.en : getW(w)) + typeLabel;
+  const others = shuffle(sesWords.filter(x => x !== w)).slice(0, 3);
+  const opts = shuffle([w, ...others]);
+  document.getElementById('dtContent').innerHTML = `<div class="duo-opts">${opts.map(o => `<button class="duo-opt" onclick="selectOpt(this,'${escH(isFwd ? getW(o) : o.en)}')">${escH(isFwd ? getW(o) : o.en)}</button>`).join('')}</div>`;
+  speak(isFwd ? w.en : getW(w), 'en');
+}
+function selectOpt(el, val) {
+  document.querySelectorAll('.duo-opt').forEach(o => o.classList.remove('selected'));
+  el.classList.add('selected'); duoSel = val;
+  document.getElementById('dtCheckBtn').disabled = false;
+  playSound('tap');
+}
+function checkAnswer() {
+  if(!duoSel) return;
+  const w = sesWords[duoIdx];
+  const isFwd = sDir === 'en-ru';
+  const correct = isFwd ? getW(w) : w.en;
+  const isOk = duoSel === correct;
+  document.querySelectorAll('.duo-opt').forEach(o => {
+    if(o.textContent === correct) o.classList.add('correct');
+    else if(o.classList.contains('selected') && !isOk) o.classList.add('wrong');
+    o.disabled = true;
+  });
+  const fb = document.getElementById('dtFeedback');
+  document.getElementById('fbIcon').textContent = isOk ? '✅' : '❌';
+  document.getElementById('fbTitle').textContent = isOk ? 'Correct!' : 'Incorrect';
+  document.getElementById('fbAnswer').textContent = isOk ? '' : 'Answer: ' + correct;
+  fb.className = 'feedback-bar show ' + (isOk ? 'ok' : 'bad');
+  document.getElementById('dtCheckBtn').style.display = 'none';
+  document.getElementById('dtContBtn').style.display = 'block';
+  if(isOk) {
+    sOk++; dtXP += 10; dtStreak++;
+    document.getElementById('duoXP').textContent = '⭐ ' + dtXP + ' XP';
+    if(dtStreak >= 3) { document.getElementById('streakBadge').style.display='flex'; document.getElementById('streakNum').textContent = dtStreak; }
+    playSound('correct');
+    const s = getS(w); s.level = Math.min(s.level+1,5); s.seen++; setS(w,s);
+    addCoins(10);
+  } else {
+    sFail++; dtStreak = 0; document.getElementById('streakBadge').style.display='none';
+    wrongW.push(w); playSound('wrong');
+    dtHearts--;
+    if(dtHearts < 0) dtHearts = 0;
+    const hEl = document.querySelector('#dtHearts .heart:not(.lost)');
+    if(hEl) { hEl.classList.add('losing'); setTimeout(()=>{ hEl.classList.remove('losing'); hEl.classList.add('lost'); updHearts(); }, 400); }
+    else updHearts();
+    if(dtHearts <= 0) { setTimeout(() => showResults(true), 800); return; }
+    const s = getS(w); s.level = Math.max(s.level-1,0); s.seen++; setS(w,s);
+  }
+}
+function nextDuo() { duoIdx++; loadDuo(); }
+function retryAfterGameOver() { playSound('tap'); document.getElementById('gameOverScreen').classList.remove('show'); restartTest(); }
+
+// ── RESULTS ──
+function showResults(gameOver) {
+  _lastGameOver = gameOver;
+  const total = sOk + sFail;
+  const acc = total > 0 ? Math.round(sOk/total*100) : 0;
+  const earned = sOk * 10;
+  let grade, title, sub;
+  if(gameOver){grade='💔';title='No Lives!';sub='Correct: '+sOk;}
+  else if(acc>=90){grade='🏆';title='Excellent!';sub='Accuracy '+acc+'% · '+total+' questions';}
+  else if(acc>=70){grade='🌟';title='Well Done!';sub='Accuracy '+acc+'% · '+total+' questions';}
+  else if(acc>=50){grade='👍';title='Good!';sub='Accuracy '+acc+'% · Review mistakes';}
+  else{grade='💪';title='Keep Going!';sub='Accuracy '+acc+'% · Review words';}
+  playSound(gameOver?'wrong':acc>=70?'complete':'tap');
+  document.getElementById('resMascot').textContent = grade;
+  document.getElementById('resTitle').textContent = title;
+  document.getElementById('resSub').textContent = sub;
+  document.getElementById('resCorrect').textContent = sOk;
+  document.getElementById('resWrong').textContent = sFail;
+  document.getElementById('resCoins').textContent = '+'+(sMode==='flashcard'?earned:sOk*10);
+  if(sMode==='duotest') addCoins(sOk*10);
+  const winEl = document.getElementById('resActionsWin');
+  const goEl = document.getElementById('resActionsGameOver');
+  // Refresh stats after every session to guarantee progress is visible
+  updHomeStats();
+  if(gameOver && sMode==='duotest') {
+    winEl.style.display='none'; goEl.style.display='block';
+    document.getElementById('goCoinsDisplay').textContent = coins;
+    const buyBtn = document.getElementById('buyLifeBtn');
+    if(buyBtn) { if(coins>=100){buyBtn.disabled=false;buyBtn.textContent='🪙 Buy Life — 100 coins';}else{buyBtn.disabled=true;buyBtn.textContent='🪙 Not enough coins (need 100)';} }
+    const rb2 = document.getElementById('resRepeatBtn2');
+    if(rb2) rb2.style.display = wrongW.length>0?'block':'none';
+  } else {
+    winEl.style.display='block'; goEl.style.display='none';
+    const rb = document.getElementById('resRepeatBtn');
+    if(rb) rb.style.display = wrongW.length>0?'block':'none';
+  }
+  updHomeStats(); showScreen('results');
+}
+function buyLifeAndContinue() {
+  if(coins<100){playSound('wrong');return;}
+  playSound('correct'); addCoins(-100); dtHearts=1; updHearts();
+  showScreen('duotest'); loadDuo();
+}
+function restartTest() { playSound('tap'); sOk=0;sFail=0;wrongW=[]; startDuo(); }
+function repeatMistakes() {
+  playSound('tap');
+  const repeatList = wrongW.length>0?[...wrongW]:[...sesWords];
+  sesWords = shuffle(repeatList); sIdx=0;sOk=0;sFail=0;wrongW=[];isFlipped=false;
+  if(sMode==='flashcard') startFC(); else startDuo();
+}
+
+// ── UTILS ──
+function showScreen(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0);}
+function goHome(){playSound('tap');showScreen('home');updHomeStats();}
+function escH(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+function updHomeStats() {
+  updCoinDisplay();
+  const all = allWords(); let learned=0,mastered=0;
+  all.forEach(w=>{const s=getS(w);if(s.level>=1)learned++;if(s.level>=3)mastered++;});
+  document.getElementById('statTotal').textContent = all.length;
+  document.getElementById('statLearned').textContent = learned;
+  document.getElementById('statMastered').textContent = mastered;
+  
+  // Custom hero subline
+  const hs = document.getElementById('heroSubline');
+  if(hs) hs.textContent = all.length + '+ words · progress saved';
+
+  document.querySelectorAll('.topic-item').forEach(el=>{
+    const tid=el.dataset.tid,t=topics.find(x=>x.id===tid);if(!t)return;
+    let done=0;t.words.forEach(w=>{if(getS(w).level>=2)done++;});
+    const pct=Math.round(done/t.words.length*100);
+    const p=el.querySelector('.t-pct'),f=el.querySelector('.mini-fill');
+    if(p)p.textContent=pct+'%';if(f)f.style.width=pct+'%';
+  });
+}
+
+function renderTopics() {
+  const list = document.getElementById('topicsList'); list.innerHTML = '';
+  let newSectionShown = false;
+  const now = new Date();
+  const dateStr = now.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  topics.forEach(t => {
+    if(t.isNew && !newSectionShown) {
+      newSectionShown = true;
+      const sep = document.createElement('div');
+      sep.className = 'new-topics-divider';
+      sep.innerHTML = '<div class="new-topics-divider-line"><span class="new-badge">✨ New This Week</span></div><div class="new-topics-date">Added '+dateStr+'</div>';
+      list.appendChild(sep);
+    }
+    let done=0; t.words.forEach(w=>{if(getS(w).level>=2)done++;});
+    const pct = Math.round(done/t.words.length*100);
+    const div = document.createElement('div');
+    div.className = 'topic-item'+(t.isNew?' new-topic-item':''); div.dataset.tid = t.id;
+    div.innerHTML = '<div class="t-emoji">'+t.emoji+'</div><div class="t-info"><div class="t-name">'+escH(t.title)+'</div><div class="t-count">'+t.words.length+' words</div></div><div class="t-progress"><div class="t-pct">'+pct+'%</div><div class="mini-bar"><div class="mini-fill" style="width:'+pct+'%"></div></div></div>';
+    div.onclick = () => openOverlay(t.id);
+    list.appendChild(div);
+  });
+}
+
+initApp();
+</script>
+
+<!-- LANGUAGE SELECTOR OVERLAY -->
+<div id="langSelectOverlay">
+  <div class="lang-box">
+    <div class="lang-title">Choose Language</div>
+    <div class="lang-sub">Select your translation language</div>
+    <div class="lang-btns">
+      <button class="lang-btn ru-btn" onclick="chooseLang('ru')">
+        <span class="lang-btn-flag">🇷🇺</span>
+        <div class="lang-btn-info">
+          <div class="lang-btn-name">Russian</div>
+          <div class="lang-btn-sub">Word translations in Russian</div>
+        </div>
+      </button>
+      <button class="lang-btn uz-btn" onclick="chooseLang('uz')">
+        <span class="lang-btn-flag">🇺🇿</span>
+        <div class="lang-btn-info">
+          <div class="lang-btn-name">Uzbek</div>
+          <div class="lang-btn-sub">Word translations in Uzbek</div>
+        </div>
+      </button>
+    </div>
+  </div>
+</div>
+
+</body></html>
